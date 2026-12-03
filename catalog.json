@@ -1,0 +1,32 @@
+{
+  "plugins": [
+    {
+      "id": "upscale-anime",
+      "version": 1,
+      "name": "Upscale and clean",
+      "summary": "Removes noise and enlarges drawings",
+      "licence": "BSD-3-Clause",
+      "engine": "tiled_image",
+      "files": [
+        {
+          "name": "plugin.json",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/upscale-anime/plugin.json",
+          "size": 614,
+          "sha256": "702a6f43b7da2c4bb67ba267350e64c10ce4f31662ddd807507f2a11569c209e"
+        },
+        {
+          "name": "model.onnx",
+          "url": "https://github.com/doctor-utsugi/pawlette-plugins/releases/download/upscale-anime-v1/model.onnx",
+          "size": 2492843,
+          "sha256": "917ef59bd0c3cd1424db8ea315a8b324cc5db94e4b911646d990c560af1b5aec"
+        },
+        {
+          "name": "LICENSE",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/upscale-anime/LICENSE",
+          "size": 1519,
+          "sha256": "4a699ec4863d96a91fc265948a0c90033f7e8735d515524dcf3444736406e0c2"
+        }
+      ]
+    }
+  ]
+}
