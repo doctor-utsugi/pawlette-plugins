@@ -1,6 +1,62 @@
 {
   "plugins": [
     {
+      "id": "clean-scans",
+      "version": 1,
+      "name": "Clean scans and photos",
+      "summary": "For paper sketches: removes grain, blur and JPEG marks",
+      "licence": "BSD-3-Clause",
+      "engine": "tiled_image",
+      "files": [
+        {
+          "name": "plugin.json",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/clean-scans/plugin.json",
+          "size": 687,
+          "sha256": "0d2ea99f97e7d02a234b42a6e84f645cf7132d953871e663f3b852534caf7d14"
+        },
+        {
+          "name": "model.onnx",
+          "url": "https://github.com/doctor-utsugi/pawlette-plugins/releases/download/clean-scans-v1/model.onnx",
+          "size": 4866363,
+          "sha256": "3632a77407ad2c89f4f585ab4672f473185dd903a5a626a26179ce9ed5fb896a"
+        },
+        {
+          "name": "LICENSE",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/clean-scans/LICENSE",
+          "size": 1519,
+          "sha256": "4a699ec4863d96a91fc265948a0c90033f7e8735d515524dcf3444736406e0c2"
+        }
+      ]
+    },
+    {
+      "id": "clean-scans-gentle",
+      "version": 1,
+      "name": "Clean scans, gentle",
+      "summary": "A lighter clean that keeps pencil and paper texture",
+      "licence": "BSD-3-Clause",
+      "engine": "tiled_image",
+      "files": [
+        {
+          "name": "plugin.json",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/clean-scans-gentle/plugin.json",
+          "size": 682,
+          "sha256": "f0ec7b4e1c57f15ca24fd46aef0de322e363bf310c8d47db474e8549f804ac1e"
+        },
+        {
+          "name": "model.onnx",
+          "url": "https://github.com/doctor-utsugi/pawlette-plugins/releases/download/clean-scans-gentle-v1/model.onnx",
+          "size": 4866363,
+          "sha256": "5260a8e70edc0c19d4d8beb860c8252d7eb67864f0b59fad30c22c35a3757663"
+        },
+        {
+          "name": "LICENSE",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/clean-scans-gentle/LICENSE",
+          "size": 1519,
+          "sha256": "4a699ec4863d96a91fc265948a0c90033f7e8735d515524dcf3444736406e0c2"
+        }
+      ]
+    },
+    {
       "id": "upscale-anime",
       "version": 1,
       "name": "Upscale and clean",
@@ -23,6 +79,34 @@
         {
           "name": "LICENSE",
           "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/upscale-anime/LICENSE",
+          "size": 1519,
+          "sha256": "4a699ec4863d96a91fc265948a0c90033f7e8735d515524dcf3444736406e0c2"
+        }
+      ]
+    },
+    {
+      "id": "upscale-anime-hq",
+      "version": 1,
+      "name": "Upscale, high quality",
+      "summary": "Sharper lines for print. Much slower",
+      "licence": "BSD-3-Clause",
+      "engine": "tiled_image",
+      "files": [
+        {
+          "name": "plugin.json",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/upscale-anime-hq/plugin.json",
+          "size": 674,
+          "sha256": "1791cffc30158a28acae3e3452257ee468deef09b36e89583ed4d5e2eb4d96cc"
+        },
+        {
+          "name": "model.onnx",
+          "url": "https://github.com/doctor-utsugi/pawlette-plugins/releases/download/upscale-anime-hq-v1/model.onnx",
+          "size": 17940193,
+          "sha256": "09f33cf7362e16f207fcb6e7da3607f1abd23973d2b44746f8a6aa718f1567e5"
+        },
+        {
+          "name": "LICENSE",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/upscale-anime-hq/LICENSE",
           "size": 1519,
           "sha256": "4a699ec4863d96a91fc265948a0c90033f7e8735d515524dcf3444736406e0c2"
         }
