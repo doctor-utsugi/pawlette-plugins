@@ -15,5 +15,8 @@ To write one, see [docs/writing-plugins.md](docs/writing-plugins.md).
 | remove-background | Cuts out the subject of a drawing or photo and leaves the background clear | Apache-2.0 |
 | ai-improve | Redraws your picture cleaner using an AI service and account you choose | CC0-1.0 |
 | advanced-models | 4 more figures and 21 more hairstyles for the 3D figures | CC-BY-4.0 |
+| brushes-ink | An "Ink" tab: bristle ink, dry sumi, splatter, a soft 6B pencil and stipple | CC0-1.0 |
+| brushes-nature | A "Nature" tab: fur, hair strands, foliage, tall grass, smoke and snow | CC0-1.0 |
+| local-ai-tools | Redraws the selected part with a ComfyUI you run yourself | CC0-1.0 |
 
 Each plugin keeps the licence of its own files in its folder.

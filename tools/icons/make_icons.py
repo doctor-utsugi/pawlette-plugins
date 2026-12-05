@@ -46,6 +46,19 @@ ICONS = {
     "remove-background": ("#ffffff", "#f1f2f5", checker(32, 32, 6, 32, "#c9ced8") + '''
         <path d="M128 46 C172 46 196 92 178 128 C214 142 214 206 176 206 H80 C42 206 42 142 78 128 C60 92 84 46 128 46 z" fill="#e6607a"/>
         <path d="M128 46 C172 46 196 92 178 128 C214 142 214 206 176 206 H80 C42 206 42 142 78 128 C60 92 84 46 128 46 z" fill="none" stroke="#26262c" stroke-width="9" stroke-dasharray="18 14" stroke-linecap="round"/>'''),
+    "remove-background-anime": ("#2f3a5f", "#1c2340", checker(32, 32, 6, 32, "#46517a") + '''
+        <path d="M128 46 C172 46 196 92 178 128 C214 142 214 206 176 206 H80 C42 206 42 142 78 128 C60 92 84 46 128 46 z" fill="#f2b134" stroke="#fff" stroke-width="9"/>
+        <path d="M196 40 l10 24 24 10 -24 10 -10 24 -10 -24 -24 -10 24 -10 z" fill="#fff"/>'''),
+    "brushes-ink": ("#3d3f4a", "#24262e", '''
+        <path d="M48 196 C70 150 110 176 138 128 S184 90 206 58" fill="none" stroke="#fff" stroke-width="30" stroke-linecap="round"/>
+        <path d="M44 210 C72 168 116 188 150 134" fill="none" stroke="#24262e" stroke-width="5"/>
+        <g fill="#fff"><circle cx="188" cy="168" r="13"/><circle cx="206" cy="198" r="7"/><circle cx="162" cy="194" r="5"/><circle cx="66" cy="76" r="9"/><circle cx="90" cy="54" r="5"/></g>'''),
+    "brushes-nature": ("#5aa86a", "#32743f", '''
+        <path d="M70 206 C68 150 56 120 36 96 C76 108 92 150 92 206 z M112 206 C106 126 120 80 150 44 C146 100 134 140 140 206 z M164 206 C166 158 188 124 222 106 C198 142 192 168 192 206 z" fill="#fff"/>
+        <path d="M28 210 H228" stroke="#fff" stroke-width="12" stroke-linecap="round"/>'''),
+    "local-ai-tools": ("#2f8f9d", "#1b5f6b", '''
+        <rect x="40" y="56" width="132" height="132" rx="10" fill="none" stroke="#fff" stroke-width="12" stroke-dasharray="26 18"/>
+        <path d="M180 120 L194 158 L232 172 L194 186 L180 224 L166 186 L128 172 L166 158 Z" fill="#fff"/>'''),
     "ai-improve": ("#c65bb4", "#8c3a96", f'''
         <path d="M44 100 C60 62 76 128 94 94 S122 66 132 96" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".55"/>
         <path d="M48 186 C92 130 140 214 206 146" {W}/>

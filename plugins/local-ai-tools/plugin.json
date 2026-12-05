@@ -1,0 +1,13 @@
+{
+ "id": "local-ai-tools",
+ "version": 1,
+ "name": "Local AI tools",
+ "summary": "Redraws the selected part with the ComfyUI you run on your own computer",
+ "licence": "CC0-1.0",
+ "icon": "icon.png",
+ "engine": "local_ai",
+ "files": ["plugin.json", "icon.png"],
+ "actions": [
+  {"id": "redraw", "name": "Redraw selection", "kind": "redraw", "input": "selection", "slots": ["menu"], "params": {"prompt": ""}}
+ ]
+}

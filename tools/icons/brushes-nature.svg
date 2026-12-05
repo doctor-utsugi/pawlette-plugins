@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5aa86a"/><stop offset="1" stop-color="#32743f"/></linearGradient><clipPath id="c"><rect width="256" height="256" rx="56"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="256" height="256" fill="url(#g)"/>
+        <path d="M70 206 C68 150 56 120 36 96 C76 108 92 150 92 206 z M112 206 C106 126 120 80 150 44 C146 100 134 140 140 206 z M164 206 C166 158 188 124 222 106 C198 142 192 168 192 206 z" fill="#fff"/>
+        <path d="M28 210 H228" stroke="#fff" stroke-width="12" stroke-linecap="round"/></g>
+<rect x="1.5" y="1.5" width="253" height="253" rx="54.5" fill="none" stroke="#000" stroke-opacity=".12" stroke-width="3"/>
+</svg>

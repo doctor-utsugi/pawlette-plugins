@@ -1,0 +1,78 @@
+{
+ "group": "Ink",
+ "brushes": [
+  {
+   "title": "Bristle ink",
+   "width": 40.0,
+   "min_size": 0.25,
+   "curve": "0,0;1,1;",
+   "hardness": 1.0,
+   "flow": 1.0,
+   "spacing": 0.06,
+   "paint": true,
+   "pressure_flow": false,
+   "tip_png": "bristle.png",
+   "tip_follow": true,
+   "stab": 2
+  },
+  {
+   "title": "Dry sumi",
+   "width": 90.0,
+   "min_size": 0.35,
+   "curve": "0,0;1,1;",
+   "hardness": 1.0,
+   "flow": 0.8,
+   "spacing": 0.14,
+   "paint": true,
+   "pressure_flow": true,
+   "tip_png": "sumi.png",
+   "tip_follow": true,
+   "size_jitter": 0.2,
+   "opacity_jitter": 0.55
+  },
+  {
+   "title": "Ink splatter",
+   "width": 120.0,
+   "min_size": 0.6,
+   "curve": "0,0;1,1;",
+   "hardness": 1.0,
+   "flow": 1.0,
+   "spacing": 0.9,
+   "paint": true,
+   "pressure_flow": true,
+   "tip_png": "splatter.png",
+   "scatter": 0.5,
+   "size_jitter": 0.6,
+   "angle_jitter": 1.0
+  },
+  {
+   "title": "Soft 6B",
+   "width": 22.0,
+   "min_size": 0.4,
+   "curve": "0,0;1,1;",
+   "hardness": 1.0,
+   "flow": 0.4,
+   "spacing": 0.12,
+   "paint": true,
+   "pressure_flow": true,
+   "tip_png": "graphite.png",
+   "angle_jitter": 1.0,
+   "even_spacing": true
+  },
+  {
+   "title": "Stipple",
+   "width": 60.0,
+   "min_size": 0.7,
+   "curve": "0,0;1,1;",
+   "hardness": 1.0,
+   "flow": 1.0,
+   "spacing": 0.7,
+   "paint": true,
+   "pressure_flow": true,
+   "tip_png": "stipple.png",
+   "scatter": 0.25,
+   "angle_jitter": 1.0,
+   "size_jitter": 0.2
+  }
+ ]
+}
