@@ -491,6 +491,130 @@
       ]
     },
     {
+      "id": "brushes-ink",
+      "version": 1,
+      "name": "Ink and sketch brushes",
+      "summary": "Bristle ink, dry sumi, splatter, a soft 6B pencil and stipple",
+      "licence": "CC0-1.0",
+      "engine": "brush_pack",
+      "icon": "icon.png",
+      "files": [
+        {
+          "name": "plugin.json",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/brushes-ink/plugin.json",
+          "size": 385,
+          "sha256": "25ca26fabd5d7bd2e441c0e16bdd5defa067e9f812f8b2243a9f70225d674dd6"
+        },
+        {
+          "name": "icon.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/brushes-ink/icon.png",
+          "size": 11710,
+          "sha256": "616d32dd8436f9b93961b7773c7c0515d53fe7ba8cce156d89e6d11344e6e771"
+        },
+        {
+          "name": "brushes.json",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/brushes-ink/brushes.json",
+          "size": 1450,
+          "sha256": "9a8fde6d8e463e3440a2053fd1512d45ee59674cceb6850e8503d4beedd150d3"
+        },
+        {
+          "name": "bristle.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/brushes-ink/bristle.png",
+          "size": 7639,
+          "sha256": "e066b13b87762ae6490e4c2416d0037ae8c1dc277e88e26900d6a834b3afad85"
+        },
+        {
+          "name": "sumi.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/brushes-ink/sumi.png",
+          "size": 4593,
+          "sha256": "c3bb1145d57ea4f8c9fc7719fdd7e654a64a35acc790029bcad4b9a6b9c217e9"
+        },
+        {
+          "name": "splatter.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/brushes-ink/splatter.png",
+          "size": 6945,
+          "sha256": "31a27813d9afe8d5e1d3af3481b8fd5c4906fef41aab9ef293c0c1e4824513f6"
+        },
+        {
+          "name": "graphite.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/brushes-ink/graphite.png",
+          "size": 43381,
+          "sha256": "32d48007b3954ff5f32cf8157a485d439eca6997136a0b92f47f2d123b78de20"
+        },
+        {
+          "name": "stipple.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/brushes-ink/stipple.png",
+          "size": 5940,
+          "sha256": "680897733ed1b0b39421c19cd222001ad163fbd0585667a948144578d1dfe6f6"
+        }
+      ]
+    },
+    {
+      "id": "brushes-nature",
+      "version": 1,
+      "name": "Nature brushes",
+      "summary": "Fur, hair strands, foliage, tall grass, smoke and snow",
+      "licence": "CC0-1.0",
+      "engine": "brush_pack",
+      "icon": "icon.png",
+      "files": [
+        {
+          "name": "plugin.json",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/brushes-nature/plugin.json",
+          "size": 382,
+          "sha256": "af605b41b01261b70fca820235ddbc3ace05d2fea58788272a21ef9bc25175c7"
+        },
+        {
+          "name": "icon.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/brushes-nature/icon.png",
+          "size": 10954,
+          "sha256": "8d33f122c5a0a6c8a4e93a520b06e4ae31c678b4d224afe0af8e2ae6f3dd02f3"
+        },
+        {
+          "name": "brushes.json",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/brushes-nature/brushes.json",
+          "size": 1762,
+          "sha256": "f4d1a511f409860e767d455ca74ac2e4014f1acaafb6372a0c39bae516584373"
+        },
+        {
+          "name": "fur.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/brushes-nature/fur.png",
+          "size": 14388,
+          "sha256": "e3ebf3f5828437d46b11f48adc0a37a7a1f9614cebd5b9d52fc7524a10d6dd92"
+        },
+        {
+          "name": "hair.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/brushes-nature/hair.png",
+          "size": 4680,
+          "sha256": "3838879bca84f85e2d02a95ca7eb5b91b9ecb22ae77c0d5b1eed6ed69927f216"
+        },
+        {
+          "name": "foliage.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/brushes-nature/foliage.png",
+          "size": 15037,
+          "sha256": "7e9029051103ca5b4cbaaff7a2e43cc639861131adc46c46957bb0fe5c6af2ff"
+        },
+        {
+          "name": "tall-grass.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/brushes-nature/tall-grass.png",
+          "size": 14159,
+          "sha256": "3db6ebc56a27172e2f6af57e8cb1301ad9005791a6bacac66c3e8fd7de76a07a"
+        },
+        {
+          "name": "smoke.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/brushes-nature/smoke.png",
+          "size": 9572,
+          "sha256": "2f655a09caaa6e659f69aab1e6e658f0b11e337eb918e883c425e33a7c544318"
+        },
+        {
+          "name": "snow.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/brushes-nature/snow.png",
+          "size": 10411,
+          "sha256": "62fae39dbabc2e725cbc4d70a0950fc94bfcd798e0425e8a8bad2aafc5e0a8ef"
+        }
+      ]
+    },
+    {
       "id": "clean-scans",
       "version": 1,
       "name": "Clean scans and photos",
@@ -584,6 +708,41 @@
       ]
     },
     {
+      "id": "local-ai-tools",
+      "version": 1,
+      "name": "Local AI tools",
+      "summary": "Erases what you select, and redraws it with the ComfyUI you run yourself",
+      "licence": "MIT",
+      "engine": "local_ai",
+      "icon": "icon.png",
+      "files": [
+        {
+          "name": "plugin.json",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/local-ai-tools/plugin.json",
+          "size": 579,
+          "sha256": "d7648456eb43bc5379b9089f0c0dce705a5a645123be502c3f7602a3013f173c"
+        },
+        {
+          "name": "icon.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/local-ai-tools/icon.png",
+          "size": 8347,
+          "sha256": "0ecbd951498e83732406da7cf7167becd1378b889af9ec33661730af4d774c02"
+        },
+        {
+          "name": "model.onnx",
+          "url": "https://github.com/doctor-utsugi/pawlette-plugins/releases/download/local-ai-tools-v1/model.onnx",
+          "size": 28042417,
+          "sha256": "4e3d0dc436c300558df5b8943590d4af0288ff03e6a633f220c39cc272684b87"
+        },
+        {
+          "name": "LICENSE",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/local-ai-tools/LICENSE",
+          "size": 1083,
+          "sha256": "674e33456b8d03693b84ab305aa7372d93c91e68b234651b0adad106d518e6eb"
+        }
+      ]
+    },
+    {
       "id": "remove-background",
       "version": 1,
       "name": "Remove background",
@@ -615,6 +774,41 @@
           "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/remove-background/icon.png",
           "size": 12570,
           "sha256": "1680e9f9b44003451be9eaa20472dcda2bcfef0b32b8bb04ea04db67b35d452b"
+        }
+      ]
+    },
+    {
+      "id": "remove-background-anime",
+      "version": 1,
+      "name": "Remove background (anime, HQ)",
+      "summary": "Cleaner cut-outs of anime characters and drawings. For computers: needs about 2 GB of free memory",
+      "licence": "Apache-2.0",
+      "engine": "matte",
+      "icon": "icon.png",
+      "files": [
+        {
+          "name": "plugin.json",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/remove-background-anime/plugin.json",
+          "size": 594,
+          "sha256": "fcd5b11c7c7648ff5bc7edef60661a9a8534aa876da711c4f583181b4e224310"
+        },
+        {
+          "name": "model.onnx",
+          "url": "https://github.com/doctor-utsugi/pawlette-plugins/releases/download/remove-background-anime-v1/model.onnx",
+          "size": 176069933,
+          "sha256": "f15622d853e8260172812b657053460e20806f04b9e05147d49af7bed31a6e99"
+        },
+        {
+          "name": "LICENSE",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/remove-background-anime/LICENSE",
+          "size": 11499,
+          "sha256": "ab74fc077b4af4f8759db455380ab6d6c3f62c8ac177aae26de3b7a711c6428f"
+        },
+        {
+          "name": "icon.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/remove-background-anime/icon.png",
+          "size": 12684,
+          "sha256": "c6094aca6314aeddf04747d1bf0b6b9745843198360b59fe21c56da07df5c3b5"
         }
       ]
     },

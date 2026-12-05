@@ -2,12 +2,14 @@
  "id": "local-ai-tools",
  "version": 1,
  "name": "Local AI tools",
- "summary": "Redraws the selected part with the ComfyUI you run on your own computer",
- "licence": "CC0-1.0",
+ "summary": "Erases what you select, and redraws it with the ComfyUI you run yourself",
+ "licence": "MIT",
  "icon": "icon.png",
  "engine": "local_ai",
- "files": ["plugin.json", "icon.png"],
+ "model": {"file": "model.onnx"},
+ "files": ["plugin.json", "icon.png", "model.onnx", "LICENSE"],
  "actions": [
+  {"id": "erase", "name": "Erase selected object", "kind": "erase", "input": "selection", "slots": ["menu"]},
   {"id": "redraw", "name": "Redraw selection", "kind": "redraw", "input": "selection", "slots": ["menu"], "params": {"prompt": ""}}
  ]
 }
