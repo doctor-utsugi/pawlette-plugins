@@ -1,0 +1,41 @@
+{
+  "id": "flat-colours",
+  "version": 1,
+  "name": "Flat colours",
+  "summary": "Fills each area of your line art with its own color, ready to repaint",
+  "licence": "CC0-1.0",
+  "icon": "icon.png",
+  "engine": "flats",
+  "files": [
+    "plugin.json",
+    "icon.png"
+  ],
+  "actions": [
+    {
+      "id": "flats",
+      "name": "Flat colours",
+      "icon": "paint-bucket",
+      "input": "layer",
+      "params": {
+        "gap": 6
+      },
+      "slots": [
+        "menu",
+        "toolbar"
+      ]
+    },
+    {
+      "id": "flats-open",
+      "name": "Flat colours (lines with gaps)",
+      "icon": "paint-bucket",
+      "input": "layer",
+      "params": {
+        "gap": 14
+      },
+      "slots": [
+        "menu",
+        "toolbar"
+      ]
+    }
+  ]
+}

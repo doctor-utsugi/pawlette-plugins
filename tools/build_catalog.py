@@ -28,7 +28,8 @@ def entry(folder, repo):
             url = f"https://raw.githubusercontent.com/{repo}/main/plugins/{manifest['id']}/{name}"
         files.append({"name": name, "url": url, "size": len(data), "sha256": hashlib.sha256(data).hexdigest()})
     keys = ("id", "version", "name", "summary", "licence", "engine")
-    return {**{k: manifest[k] for k in keys}, "files": files}
+    extra = {"icon": manifest["icon"]} if "icon" in manifest else {}
+    return {**{k: manifest[k] for k in keys}, **extra, "files": files}
 
 
 def main():

@@ -4,6 +4,7 @@
   "name": "Advanced model pack",
   "summary": "4 more figures and 21 more hairstyles for the 3D figures",
   "licence": "CC-BY-4.0",
+  "icon": "icon.png",
   "engine": "model_pack",
   "files": [
     "plugin.json",
@@ -80,7 +81,8 @@
     "styloo_loose_fair.png",
     "styloo_tail.bin",
     "styloo_tail.jpg",
-    "styloo_tail.png"
+    "styloo_tail.png",
+    "icon.png"
   ],
   "actions": []
 }

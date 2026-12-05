@@ -7,12 +7,13 @@
       "summary": "4 more figures and 21 more hairstyles for the 3D figures",
       "licence": "CC-BY-4.0",
       "engine": "model_pack",
+      "icon": "icon.png",
       "files": [
         {
           "name": "plugin.json",
           "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/plugin.json",
-          "size": 2654,
-          "sha256": "769588d196d11640a2eda3ab76a3cdb68553b7fcefd1a3ec22cdf218302c4015"
+          "size": 2692,
+          "sha256": "afec03c51b18da6553984f3a4e9df27763faa0d6c837088fc978c2e8a92d8f34"
         },
         {
           "name": "models.json",
@@ -457,6 +458,35 @@
           "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/styloo_tail.png",
           "size": 22357,
           "sha256": "69f6c062189afd8781520fe95cc8e18ccd13a0f5c4efc624c2a98cea9a91d9fa"
+        },
+        {
+          "name": "icon.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/icon.png",
+          "size": 11479,
+          "sha256": "5c1862bc81c256b71a0b7589582b8bd29b8555a2f377dea75f3ef37155d7b60e"
+        }
+      ]
+    },
+    {
+      "id": "ai-improve",
+      "version": 1,
+      "name": "Improve with AI",
+      "summary": "Redraws your picture cleaner using an AI service and account you choose",
+      "licence": "CC0-1.0",
+      "engine": "cloud_image",
+      "icon": "icon.png",
+      "files": [
+        {
+          "name": "plugin.json",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/ai-improve/plugin.json",
+          "size": 1237,
+          "sha256": "bf1d60184d82a8f51d75a20b2976718721d89715530255e3195689a9d093491f"
+        },
+        {
+          "name": "icon.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/ai-improve/icon.png",
+          "size": 11884,
+          "sha256": "6b8ac426f8b708c96f9a1c246aa92b13f96d5265dce03a7aceaddbbc964c9ea0"
         }
       ]
     },
@@ -467,12 +497,13 @@
       "summary": "For paper sketches: removes grain, blur and JPEG marks",
       "licence": "BSD-3-Clause",
       "engine": "tiled_image",
+      "icon": "icon.png",
       "files": [
         {
           "name": "plugin.json",
           "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/clean-scans/plugin.json",
-          "size": 687,
-          "sha256": "0d2ea99f97e7d02a234b42a6e84f645cf7132d953871e663f3b852534caf7d14"
+          "size": 725,
+          "sha256": "3114fdc21dff868b100c2894f3401fbd4b343ee037b49768f4e342b1f41675cf"
         },
         {
           "name": "model.onnx",
@@ -485,6 +516,12 @@
           "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/clean-scans/LICENSE",
           "size": 1519,
           "sha256": "4a699ec4863d96a91fc265948a0c90033f7e8735d515524dcf3444736406e0c2"
+        },
+        {
+          "name": "icon.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/clean-scans/icon.png",
+          "size": 7522,
+          "sha256": "f4b3a886d92777dcade5de5dfb81c8e55c3d868d4819dde626272fc7742ac507"
         }
       ]
     },
@@ -495,12 +532,13 @@
       "summary": "A lighter clean that keeps pencil and paper texture",
       "licence": "BSD-3-Clause",
       "engine": "tiled_image",
+      "icon": "icon.png",
       "files": [
         {
           "name": "plugin.json",
           "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/clean-scans-gentle/plugin.json",
-          "size": 682,
-          "sha256": "f0ec7b4e1c57f15ca24fd46aef0de322e363bf310c8d47db474e8549f804ac1e"
+          "size": 720,
+          "sha256": "d44fa2db1859d433739432600e419170980b9a31a11969c094c5d7da03a0157f"
         },
         {
           "name": "model.onnx",
@@ -513,6 +551,70 @@
           "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/clean-scans-gentle/LICENSE",
           "size": 1519,
           "sha256": "4a699ec4863d96a91fc265948a0c90033f7e8735d515524dcf3444736406e0c2"
+        },
+        {
+          "name": "icon.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/clean-scans-gentle/icon.png",
+          "size": 9419,
+          "sha256": "3c6a2ed4073af5c0d59c59fb76de7bae558fb09f28f102135769b5521363ad16"
+        }
+      ]
+    },
+    {
+      "id": "flat-colours",
+      "version": 1,
+      "name": "Flat colours",
+      "summary": "Fills each area of your line art with its own color, ready to repaint",
+      "licence": "CC0-1.0",
+      "engine": "flats",
+      "icon": "icon.png",
+      "files": [
+        {
+          "name": "plugin.json",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/flat-colours/plugin.json",
+          "size": 759,
+          "sha256": "1cb8627db3170c7930b53588ca9cd2ba70b7b01b8b5e8c78c2acc9e473548740"
+        },
+        {
+          "name": "icon.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/flat-colours/icon.png",
+          "size": 14627,
+          "sha256": "898561ae55a369ffd50049ee05fc9ca6739fa35ddec77ffc41c6bf622b05f7ce"
+        }
+      ]
+    },
+    {
+      "id": "remove-background",
+      "version": 1,
+      "name": "Remove background",
+      "summary": "Cuts out the subject of a drawing or photo and leaves the background clear.",
+      "licence": "Apache-2.0",
+      "engine": "matte",
+      "icon": "icon.png",
+      "files": [
+        {
+          "name": "plugin.json",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/remove-background/plugin.json",
+          "size": 554,
+          "sha256": "1bea6d970c28f7d89c2881de0da541d0f93295ddb2fd1f3326aacb887aa02ba7"
+        },
+        {
+          "name": "model.onnx",
+          "url": "https://github.com/doctor-utsugi/pawlette-plugins/releases/download/remove-background-v1/model.onnx",
+          "size": 4574861,
+          "sha256": "309c8469258dda742793dce0ebea8e6dd393174f89934733ecc8b14c76f4ddd8"
+        },
+        {
+          "name": "LICENSE",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/remove-background/LICENSE",
+          "size": 11506,
+          "sha256": "8e50099eaa0e21a8f3f1e638a61c8282141edeb2f5a45e88445a860ec96c9376"
+        },
+        {
+          "name": "icon.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/remove-background/icon.png",
+          "size": 12570,
+          "sha256": "1680e9f9b44003451be9eaa20472dcda2bcfef0b32b8bb04ea04db67b35d452b"
         }
       ]
     },
@@ -523,12 +625,13 @@
       "summary": "Removes noise and enlarges drawings",
       "licence": "BSD-3-Clause",
       "engine": "tiled_image",
+      "icon": "icon.png",
       "files": [
         {
           "name": "plugin.json",
           "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/upscale-anime/plugin.json",
-          "size": 614,
-          "sha256": "702a6f43b7da2c4bb67ba267350e64c10ce4f31662ddd807507f2a11569c209e"
+          "size": 648,
+          "sha256": "fc31d20333c0f33e6b77bfb262c486f78dedbe715e178c10df6b478eabf37287"
         },
         {
           "name": "model.onnx",
@@ -541,6 +644,12 @@
           "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/upscale-anime/LICENSE",
           "size": 1519,
           "sha256": "4a699ec4863d96a91fc265948a0c90033f7e8735d515524dcf3444736406e0c2"
+        },
+        {
+          "name": "icon.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/upscale-anime/icon.png",
+          "size": 10618,
+          "sha256": "681a08482f59d5ab4166222cb9528ebdc8d130157d68937e9b029d6af5314fee"
         }
       ]
     },
@@ -551,12 +660,13 @@
       "summary": "Sharper lines for print. Much slower",
       "licence": "BSD-3-Clause",
       "engine": "tiled_image",
+      "icon": "icon.png",
       "files": [
         {
           "name": "plugin.json",
           "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/upscale-anime-hq/plugin.json",
-          "size": 674,
-          "sha256": "1791cffc30158a28acae3e3452257ee468deef09b36e89583ed4d5e2eb4d96cc"
+          "size": 712,
+          "sha256": "db91b7904bde86127f0da06e09e7564af2d49bdbb4319546b758e23c6148bb61"
         },
         {
           "name": "model.onnx",
@@ -569,6 +679,12 @@
           "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/upscale-anime-hq/LICENSE",
           "size": 1519,
           "sha256": "4a699ec4863d96a91fc265948a0c90033f7e8735d515524dcf3444736406e0c2"
+        },
+        {
+          "name": "icon.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/upscale-anime-hq/icon.png",
+          "size": 8895,
+          "sha256": "b22e84ec25a1786abc0ace45143744af454277ea5ba07d666003306e368960d0"
         }
       ]
     }

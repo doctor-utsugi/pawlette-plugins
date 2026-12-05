@@ -11,5 +11,9 @@ To write one, see [docs/writing-plugins.md](docs/writing-plugins.md).
 | clean-scans | Cleans grain and blur from paper sketches (Real-ESRGAN general) | BSD-3-Clause |
 | clean-scans-gentle | The same, keeping pencil and paper texture (Real-ESRGAN general, wdn) | BSD-3-Clause |
 | upscale-anime-hq | Sharper upscaling for print, slower (Real-ESRGAN anime 6B) | BSD-3-Clause |
+| flat-colours | Fills each area of your line art with its own color, ready to repaint | CC0-1.0 |
+| remove-background | Cuts out the subject of a drawing or photo and leaves the background clear | Apache-2.0 |
+| ai-improve | Redraws your picture cleaner using an AI service and account you choose | CC0-1.0 |
+| advanced-models | 4 more figures and 21 more hairstyles for the 3D figures | CC-BY-4.0 |
 
 Each plugin keeps the licence of its own files in its folder.

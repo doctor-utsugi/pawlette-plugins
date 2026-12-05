@@ -1,0 +1,49 @@
+{
+  "id": "ai-improve",
+  "version": 1,
+  "name": "Improve with AI",
+  "summary": "Redraws your picture cleaner using an AI service and account you choose",
+  "licence": "CC0-1.0",
+  "icon": "icon.png",
+  "engine": "cloud_image",
+  "providers": {
+    "gemini": {
+      "model": "gemini-nano-banana-2.1"
+    },
+    "openai": {
+      "model": "gpt-image-2.5-sunburst"
+    }
+  },
+  "files": [
+    "plugin.json",
+    "icon.png"
+  ],
+  "actions": [
+    {
+      "id": "improve",
+      "name": "Improve with AI",
+      "icon": "sparkles",
+      "input": "layer",
+      "params": {
+        "prompt": "Redraw this picture as a clean, finished illustration. Keep the same subject, pose, composition and style; tidy the lines, even out the colours and add soft, consistent shading. Do not add or remove elements."
+      },
+      "slots": [
+        "menu",
+        "toolbar"
+      ]
+    },
+    {
+      "id": "colour",
+      "name": "Colour with AI",
+      "icon": "paint-bucket",
+      "input": "page",
+      "params": {
+        "prompt": "Colour this line art. Keep every line exactly where it is; add flat base colours and simple soft shading that suit the subject."
+      },
+      "slots": [
+        "menu",
+        "toolbar"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "remove-background",
+  "version": 1,
+  "name": "Remove background",
+  "summary": "Cuts out the subject of a drawing or photo and leaves the background clear.",
+  "licence": "Apache-2.0",
+  "icon": "icon.png",
+  "engine": "matte",
+  "model": {"file": "model.onnx", "tile": 320, "mean": [0.485, 0.456, 0.406], "std": [0.229, 0.224, 0.225]},
+  "files": ["plugin.json", "model.onnx", "LICENSE", "icon.png"],
+  "actions": [
+    {"id": "cut-out", "name": "Remove background", "icon": "scissors", "input": "layer", "slots": ["menu", "toolbar"]}
+  ]
+}

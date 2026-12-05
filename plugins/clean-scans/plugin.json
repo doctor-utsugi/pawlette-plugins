@@ -4,6 +4,7 @@
   "name": "Clean scans and photos",
   "summary": "For paper sketches: removes grain, blur and JPEG marks",
   "licence": "BSD-3-Clause",
+  "icon": "icon.png",
   "engine": "tiled_image",
   "model": {
     "file": "model.onnx",
@@ -14,7 +15,8 @@
   "files": [
     "plugin.json",
     "model.onnx",
-    "LICENSE"
+    "LICENSE",
+    "icon.png"
   ],
   "actions": [
     {"id": "clean", "name": "Clean scans and photos", "icon": "sparkles", "input": "layer", "params": {"out_scale": 1}, "slots": ["menu", "toolbar"]},
