@@ -1,3 +1,4 @@
 *.onnx
 *.pth
 __pycache__/
+plugins/advanced-models/*.glb

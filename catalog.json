@@ -1,6 +1,466 @@
 {
   "plugins": [
     {
+      "id": "advanced-models",
+      "version": 1,
+      "name": "Advanced model pack",
+      "summary": "4 more figures and 21 more hairstyles for the 3D figures",
+      "licence": "CC-BY-4.0",
+      "engine": "model_pack",
+      "files": [
+        {
+          "name": "plugin.json",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/plugin.json",
+          "size": 2654,
+          "sha256": "769588d196d11640a2eda3ab76a3cdb68553b7fcefd1a3ec22cdf218302c4015"
+        },
+        {
+          "name": "models.json",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/models.json",
+          "size": 396,
+          "sha256": "f752049368edf34a1edc7976e08faaefb110e15d121ec31aeb6dca967d4e43dd"
+        },
+        {
+          "name": "hair.json",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/hair.json",
+          "size": 3934,
+          "sha256": "01c3f289a046a46efbaa9efa692aee052cc7d2315d6793b9fc766eec98906efe"
+        },
+        {
+          "name": "CREDITS.md",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/CREDITS.md",
+          "size": 2266,
+          "sha256": "dc61315b69e8432352011a828324001ac9a27ead21fe8b65b916b3d1939e206d"
+        },
+        {
+          "name": "chibi_archer.glb",
+          "url": "https://github.com/doctor-utsugi/pawlette-plugins/releases/download/advanced-models-v1/chibi_archer.glb",
+          "size": 3530672,
+          "sha256": "c991120cd1c8c4c57b24fc3b7afd1e53d16194e503e3a5e678c9799f1e37850b"
+        },
+        {
+          "name": "chibi_archer.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/chibi_archer.png",
+          "size": 39817,
+          "sha256": "c537fd8b9032d9d14012bbebe20fcf014e84a230e30a46c213a1232888bbaa0e"
+        },
+        {
+          "name": "chibi_knight.glb",
+          "url": "https://github.com/doctor-utsugi/pawlette-plugins/releases/download/advanced-models-v1/chibi_knight.glb",
+          "size": 6324220,
+          "sha256": "f5f5c462bc17f7ad2a180f30512de7825677b125c2333eff2c8624e3cc286ad9"
+        },
+        {
+          "name": "chibi_knight.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/chibi_knight.png",
+          "size": 37449,
+          "sha256": "75510431ffae486456338681b57785e3e913434b2ef1114e0059c7441a51dae7"
+        },
+        {
+          "name": "chibi_merchant.glb",
+          "url": "https://github.com/doctor-utsugi/pawlette-plugins/releases/download/advanced-models-v1/chibi_merchant.glb",
+          "size": 1993964,
+          "sha256": "575f66a9cf9160683fb0bd563e9445478f9795007d2cd89c32022870c75642c5"
+        },
+        {
+          "name": "chibi_merchant.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/chibi_merchant.png",
+          "size": 37775,
+          "sha256": "77760d627ec63ba30c915df0c3e7ebb3864f37c8abe26de62be74f93805d74e1"
+        },
+        {
+          "name": "chibi_student.glb",
+          "url": "https://github.com/doctor-utsugi/pawlette-plugins/releases/download/advanced-models-v1/chibi_student.glb",
+          "size": 2433896,
+          "sha256": "98fd2b3f4bb96a001f4628a725ec56b0fab30e28fcd2f88d91dc434721935ab3"
+        },
+        {
+          "name": "chibi_student.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/chibi_student.png",
+          "size": 39050,
+          "sha256": "62e36d9fd4fa97cd4efcfa7a98e140e869fd40fb12495346acb4546a19e37914"
+        },
+        {
+          "name": "neutralize_anime_hair_1.bin",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_1.bin",
+          "size": 851044,
+          "sha256": "c6e6178303d9a2b9e1340e9a2fcac9f9cad728b1a194630c1650ae1413466339"
+        },
+        {
+          "name": "neutralize_anime_hair_1.jpg",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_1.jpg",
+          "size": 631,
+          "sha256": "a5ab228a4d5ba6617f51c79f4ef9975a103113f1f0ab8029982e0b27bd50b58f"
+        },
+        {
+          "name": "neutralize_anime_hair_1.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_1.png",
+          "size": 37588,
+          "sha256": "c03ce9df76854636285a75b90ec52464f0786b10a5b991e170e079495cef4315"
+        },
+        {
+          "name": "neutralize_anime_hair_10.bin",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_10.bin",
+          "size": 324556,
+          "sha256": "92fe5c32ddbd208e6fa96b565310706459928432602079248185e33f8e500628"
+        },
+        {
+          "name": "neutralize_anime_hair_10.jpg",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_10.jpg",
+          "size": 631,
+          "sha256": "a5ab228a4d5ba6617f51c79f4ef9975a103113f1f0ab8029982e0b27bd50b58f"
+        },
+        {
+          "name": "neutralize_anime_hair_10.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_10.png",
+          "size": 23229,
+          "sha256": "bcb41868c42bee32ffe2779769b7e292c53a0edff3a136820f2105b8ca8fd990"
+        },
+        {
+          "name": "neutralize_anime_hair_11.bin",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_11.bin",
+          "size": 158164,
+          "sha256": "301ecad5c58f7d17a76d0494bb597b01ce654abf5497c09c231473bd2a904302"
+        },
+        {
+          "name": "neutralize_anime_hair_11.jpg",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_11.jpg",
+          "size": 631,
+          "sha256": "a5ab228a4d5ba6617f51c79f4ef9975a103113f1f0ab8029982e0b27bd50b58f"
+        },
+        {
+          "name": "neutralize_anime_hair_11.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_11.png",
+          "size": 32291,
+          "sha256": "7613e8cd8357f1cb6a5911c7d162e56d928898f4f9fb88d2f56317a30d3b78fc"
+        },
+        {
+          "name": "neutralize_anime_hair_13.bin",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_13.bin",
+          "size": 306244,
+          "sha256": "fe5d7c95b8f983e9760b18a6e323bcf33a548be93664841c7c5b763a38595cd4"
+        },
+        {
+          "name": "neutralize_anime_hair_13.jpg",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_13.jpg",
+          "size": 631,
+          "sha256": "a5ab228a4d5ba6617f51c79f4ef9975a103113f1f0ab8029982e0b27bd50b58f"
+        },
+        {
+          "name": "neutralize_anime_hair_13.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_13.png",
+          "size": 31562,
+          "sha256": "b845c89a84598f27efa2d6b9d5ff4e2e418369a4505cabfc6b7b5dc1d7bbce4d"
+        },
+        {
+          "name": "neutralize_anime_hair_14.bin",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_14.bin",
+          "size": 475748,
+          "sha256": "9199404164eaa9bef6e4e0d00c7546a932441b7ae583504fcd9e3239064b893d"
+        },
+        {
+          "name": "neutralize_anime_hair_14.jpg",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_14.jpg",
+          "size": 631,
+          "sha256": "a5ab228a4d5ba6617f51c79f4ef9975a103113f1f0ab8029982e0b27bd50b58f"
+        },
+        {
+          "name": "neutralize_anime_hair_14.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_14.png",
+          "size": 29183,
+          "sha256": "d0349a287455cd2134982dc3562e8f0d0dc0b06ed530e674d79d3ddf5c88f69b"
+        },
+        {
+          "name": "neutralize_anime_hair_15.bin",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_15.bin",
+          "size": 318912,
+          "sha256": "bf73b8b3899bcb9331ab33dbb75c68cc66e028d85b48a523751c68a1a268e5a2"
+        },
+        {
+          "name": "neutralize_anime_hair_15.jpg",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_15.jpg",
+          "size": 631,
+          "sha256": "a5ab228a4d5ba6617f51c79f4ef9975a103113f1f0ab8029982e0b27bd50b58f"
+        },
+        {
+          "name": "neutralize_anime_hair_15.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_15.png",
+          "size": 25704,
+          "sha256": "035b391fb5e34f3595f0cf7c08007f85d02d2e830f7f2c8bbd37b5f47cee6b6f"
+        },
+        {
+          "name": "neutralize_anime_hair_16.bin",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_16.bin",
+          "size": 545436,
+          "sha256": "0d5def824914a9e33d7b32eff00f50e0f110bf59cc035a22c0fc2f02e142294e"
+        },
+        {
+          "name": "neutralize_anime_hair_16.jpg",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_16.jpg",
+          "size": 631,
+          "sha256": "a5ab228a4d5ba6617f51c79f4ef9975a103113f1f0ab8029982e0b27bd50b58f"
+        },
+        {
+          "name": "neutralize_anime_hair_16.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_16.png",
+          "size": 32694,
+          "sha256": "180e6abf3aedda49d3038460052706970a84ad5139c0a7e7839896e510766724"
+        },
+        {
+          "name": "neutralize_anime_hair_17.bin",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_17.bin",
+          "size": 235708,
+          "sha256": "60c3c22f55b3d86a4ee06baf7209d604354d95db7720c7cc1e2cc914101a1f83"
+        },
+        {
+          "name": "neutralize_anime_hair_17.jpg",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_17.jpg",
+          "size": 631,
+          "sha256": "a5ab228a4d5ba6617f51c79f4ef9975a103113f1f0ab8029982e0b27bd50b58f"
+        },
+        {
+          "name": "neutralize_anime_hair_17.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_17.png",
+          "size": 37497,
+          "sha256": "73b94730d04fa25ff7d8379f249e9de48410ffecec0d9782fdd3ae9dddb9975f"
+        },
+        {
+          "name": "neutralize_anime_hair_18.bin",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_18.bin",
+          "size": 346884,
+          "sha256": "64af5c0fc7c08c6052f3546458194403be9778bdfae865fb5f2a7127960c998e"
+        },
+        {
+          "name": "neutralize_anime_hair_18.jpg",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_18.jpg",
+          "size": 631,
+          "sha256": "a5ab228a4d5ba6617f51c79f4ef9975a103113f1f0ab8029982e0b27bd50b58f"
+        },
+        {
+          "name": "neutralize_anime_hair_18.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_18.png",
+          "size": 37877,
+          "sha256": "4e5ee603d9948a3ab7a5645d6ce080676dec6f825f00531cb51f8123858879be"
+        },
+        {
+          "name": "neutralize_anime_hair_19.bin",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_19.bin",
+          "size": 510224,
+          "sha256": "b267b3052ec7d2671f2d70122641bf2fc74c902a27bca40cf2bc04ad21444749"
+        },
+        {
+          "name": "neutralize_anime_hair_19.jpg",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_19.jpg",
+          "size": 631,
+          "sha256": "a5ab228a4d5ba6617f51c79f4ef9975a103113f1f0ab8029982e0b27bd50b58f"
+        },
+        {
+          "name": "neutralize_anime_hair_19.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_19.png",
+          "size": 43540,
+          "sha256": "3f96e6fadd559e11769449bf1d4eddad41f50ffbf7051b208fdd64310ea924ee"
+        },
+        {
+          "name": "neutralize_anime_hair_2.bin",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_2.bin",
+          "size": 955364,
+          "sha256": "e578891104d5ba280f0cb379a861103e15054d5de17b12ff7a1ffa35a9cfe0ce"
+        },
+        {
+          "name": "neutralize_anime_hair_2.jpg",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_2.jpg",
+          "size": 631,
+          "sha256": "a5ab228a4d5ba6617f51c79f4ef9975a103113f1f0ab8029982e0b27bd50b58f"
+        },
+        {
+          "name": "neutralize_anime_hair_2.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_2.png",
+          "size": 33102,
+          "sha256": "06890933316b86f6d5a033f2d4eb95e61488512da62a4695e33402d18dbb9a64"
+        },
+        {
+          "name": "neutralize_anime_hair_3.bin",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_3.bin",
+          "size": 572460,
+          "sha256": "c2858a51d243e6efc1352f4cef83fee881aa108a5361f9446ca8eccea394bab7"
+        },
+        {
+          "name": "neutralize_anime_hair_3.jpg",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_3.jpg",
+          "size": 631,
+          "sha256": "a5ab228a4d5ba6617f51c79f4ef9975a103113f1f0ab8029982e0b27bd50b58f"
+        },
+        {
+          "name": "neutralize_anime_hair_3.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_3.png",
+          "size": 33514,
+          "sha256": "a1f1308d405c0978b832adf24b24be69c6bb5d14e1ef879535e2c977f36b3378"
+        },
+        {
+          "name": "neutralize_anime_hair_4.bin",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_4.bin",
+          "size": 657544,
+          "sha256": "22ecf16dcda48ea72087b488ca3d572b6b0ae4c077839deaf902209a67e1499d"
+        },
+        {
+          "name": "neutralize_anime_hair_4.jpg",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_4.jpg",
+          "size": 631,
+          "sha256": "a5ab228a4d5ba6617f51c79f4ef9975a103113f1f0ab8029982e0b27bd50b58f"
+        },
+        {
+          "name": "neutralize_anime_hair_4.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_4.png",
+          "size": 36320,
+          "sha256": "1a23b2a19b1b175ddbc88addd4d138be73cdce1bd0edb39027847a856419dcb2"
+        },
+        {
+          "name": "neutralize_anime_hair_5.bin",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_5.bin",
+          "size": 284060,
+          "sha256": "83522ccd04817c3791f23ddb9c7a84bf53795d59f3b66ef76b15b8ba4e1ae52d"
+        },
+        {
+          "name": "neutralize_anime_hair_5.jpg",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_5.jpg",
+          "size": 631,
+          "sha256": "a5ab228a4d5ba6617f51c79f4ef9975a103113f1f0ab8029982e0b27bd50b58f"
+        },
+        {
+          "name": "neutralize_anime_hair_5.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_5.png",
+          "size": 28653,
+          "sha256": "b0fac4752fc1a8aebac1e13c96cba3286ee9a3201ef10df7d41d67bf75d85ac3"
+        },
+        {
+          "name": "neutralize_anime_hair_6.bin",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_6.bin",
+          "size": 649044,
+          "sha256": "017ced22b6e8dd900994d2407eda03e444a5e3b771491c75bb5ee2fdec9ed475"
+        },
+        {
+          "name": "neutralize_anime_hair_6.jpg",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_6.jpg",
+          "size": 631,
+          "sha256": "a5ab228a4d5ba6617f51c79f4ef9975a103113f1f0ab8029982e0b27bd50b58f"
+        },
+        {
+          "name": "neutralize_anime_hair_6.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_6.png",
+          "size": 38839,
+          "sha256": "d2c26d582a529800af4e2e166aa972ab5e3cebdc35e1be17268a9ff0cb35cab3"
+        },
+        {
+          "name": "neutralize_anime_hair_7.bin",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_7.bin",
+          "size": 506076,
+          "sha256": "235b359a7c819ed2d5637b96fd2fd3b047ddae45fba02d800bbc251313f1e99b"
+        },
+        {
+          "name": "neutralize_anime_hair_7.jpg",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_7.jpg",
+          "size": 631,
+          "sha256": "a5ab228a4d5ba6617f51c79f4ef9975a103113f1f0ab8029982e0b27bd50b58f"
+        },
+        {
+          "name": "neutralize_anime_hair_7.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_7.png",
+          "size": 36980,
+          "sha256": "e83f74cde34a81580bac34354e14355c3e43cba00a730bc6e99e6df0f33ff95b"
+        },
+        {
+          "name": "neutralize_anime_hair_8.bin",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_8.bin",
+          "size": 338348,
+          "sha256": "972f16e48e1f2f2cc29dce3730ccd67100f969ee7e08d1695b142e244245d3ea"
+        },
+        {
+          "name": "neutralize_anime_hair_8.jpg",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_8.jpg",
+          "size": 631,
+          "sha256": "a5ab228a4d5ba6617f51c79f4ef9975a103113f1f0ab8029982e0b27bd50b58f"
+        },
+        {
+          "name": "neutralize_anime_hair_8.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_8.png",
+          "size": 33701,
+          "sha256": "10fae590dcfc8de4149d583825f16a4c1cdac57832228aab776d83f5ab4e757c"
+        },
+        {
+          "name": "neutralize_anime_hair_9.bin",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_9.bin",
+          "size": 555936,
+          "sha256": "86502995b4212bf4f290621a721a59adc3c22bf7280404eb7ee069d95ca3f39c"
+        },
+        {
+          "name": "neutralize_anime_hair_9.jpg",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_9.jpg",
+          "size": 631,
+          "sha256": "a5ab228a4d5ba6617f51c79f4ef9975a103113f1f0ab8029982e0b27bd50b58f"
+        },
+        {
+          "name": "neutralize_anime_hair_9.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/neutralize_anime_hair_9.png",
+          "size": 26005,
+          "sha256": "29921954e1419e50772cf8db48092785bed65b7661036ea0e9d235da2aad347b"
+        },
+        {
+          "name": "styloo_loose.bin",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/styloo_loose.bin",
+          "size": 48804,
+          "sha256": "520927256547d18dd8273e152c196a70a4829a6cdda1ff29e68800c63284cb00"
+        },
+        {
+          "name": "styloo_loose.jpg",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/styloo_loose.jpg",
+          "size": 103428,
+          "sha256": "8310c83bdd340aa65be53d92ff97c15d3daba8089d9f2796cb81a372037e35fa"
+        },
+        {
+          "name": "styloo_loose.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/styloo_loose.png",
+          "size": 48390,
+          "sha256": "13587787249d5a5b4d989a6e7889c90ab780306b44a2357cbaf81127b04b2cc8"
+        },
+        {
+          "name": "styloo_loose_fair.bin",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/styloo_loose_fair.bin",
+          "size": 38612,
+          "sha256": "c432c1de80eb6183dcea35e766ba32de25a964a0f76a4ee65417d71e344bd718"
+        },
+        {
+          "name": "styloo_loose_fair.jpg",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/styloo_loose_fair.jpg",
+          "size": 104812,
+          "sha256": "179f56e961238deb567b6b50ccf40e21872412c0cd90b9ce9eb434c6823003f3"
+        },
+        {
+          "name": "styloo_loose_fair.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/styloo_loose_fair.png",
+          "size": 43654,
+          "sha256": "9a4dbc12dcedd6b3556ce7dcae5bdd862adf7afe79b38bc9948b4014b198de40"
+        },
+        {
+          "name": "styloo_tail.bin",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/styloo_tail.bin",
+          "size": 14064,
+          "sha256": "59c10598fb25237a2c8b5322d5f3a1f924896877b6cdd8ce0013ef0f791afb85"
+        },
+        {
+          "name": "styloo_tail.jpg",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/styloo_tail.jpg",
+          "size": 33106,
+          "sha256": "1954b98c467e33d58b3cb4a8a51126d74923d2de8463602371838ae15a305df7"
+        },
+        {
+          "name": "styloo_tail.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/advanced-models/styloo_tail.png",
+          "size": 22357,
+          "sha256": "69f6c062189afd8781520fe95cc8e18ccd13a0f5c4efc624c2a98cea9a91d9fa"
+        }
+      ]
+    },
+    {
       "id": "clean-scans",
       "version": 1,
       "name": "Clean scans and photos",
