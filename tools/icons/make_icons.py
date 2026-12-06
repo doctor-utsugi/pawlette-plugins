@@ -27,22 +27,12 @@ ICONS = {
         <path d="M78 176 C86 120 112 92 140 88 C168 84 182 104 172 128 C160 154 120 150 112 124" fill="none" stroke="#1f242e" stroke-width="11" stroke-linecap="round"/>
         <path d="M92 196 H164" stroke="#1f242e" stroke-width="8" stroke-linecap="round" opacity=".35"/>
         <path d="M184 150 l9 22 22 9 -22 9 -9 22 -9 -22 -22 -9 22 -9 z" fill="#ffd96b"/>'''),
-    "upscale-anime-hq": ("#7d6bf0", "#5240c4", f'''
-        <path d="M52 204 V168 H84 V136 H116 V104 H128" fill="none" stroke="#fff" stroke-width="14" opacity=".55"/>
-        <path d="M128 104 C150 70 174 52 206 52" {W}/>
-        <circle cx="128" cy="104" r="13" fill="#fff"/>
-        <path d="M178 134 l11 27 27 11 -27 11 -11 27 -11 -27 -27 -11 27 -11 z" fill="#ffd96b"/>'''),
     "clean-scans": ("#27ad9d", "#157d77", '''
         <path d="M62 38 H160 L202 80 V210 a8 8 0 0 1 -8 8 H62 a8 8 0 0 1 -8 -8 V46 a8 8 0 0 1 8 -8 z" fill="#fff"/>
         <path d="M160 38 V80 H202 z" fill="#bfe8e3"/>
         <g fill="#6f8f8c"><circle cx="76" cy="78" r="5"/><circle cx="100" cy="64" r="3"/><circle cx="92" cy="104" r="4"/><circle cx="72" cy="132" r="3"/><circle cx="106" cy="150" r="5"/><circle cx="80" cy="170" r="4"/><circle cx="102" cy="192" r="3"/><circle cx="74" cy="200" r="3"/><circle cx="116" cy="88" r="3"/></g>
         <path d="M128 38 V218" stroke="#157d77" stroke-width="6" stroke-dasharray="10 10"/>
         <path d="M144 118 H182 M144 146 H182 M144 174 H170" stroke="#157d77" stroke-width="12" stroke-linecap="round"/>'''),
-    "clean-scans-gentle": ("#8f9d62", "#67763f", '''
-        <rect x="46" y="46" width="164" height="164" rx="14" fill="#fbf6e9"/>
-        <g fill="#c9bd9c"><circle cx="70" cy="74" r="3"/><circle cx="112" cy="66" r="3"/><circle cx="90" cy="112" r="3"/><circle cx="66" cy="152" r="3"/><circle cx="130" cy="186" r="3"/><circle cx="180" cy="170" r="3"/><circle cx="170" cy="190" r="3"/><circle cx="76" cy="188" r="3"/></g>
-        <path d="M70 170 C96 120 112 196 140 150" fill="none" stroke="#5b5b5b" stroke-width="9" stroke-linecap="round"/>
-        <g transform="translate(140 150) rotate(-45)"><path d="M0 0 L26 -14 V14 z" fill="#e8c49a"/><path d="M0 0 L10 -5.4 V5.4 z" fill="#444"/><rect x="26" y="-14" width="66" height="28" fill="#f2b134"/><rect x="92" y="-14" width="18" height="28" rx="4" fill="#e2738a"/></g>'''),
     "flat-colours": ("#f4f1ea", "#e2ddd2", '''
         <circle cx="128" cy="128" r="88" fill="#4a7cf0"/>
         <path d="M128 128 L128 40 A88 88 0 0 1 204 172 z" fill="#f2b134"/>

@@ -7,10 +7,8 @@ To write one, see [docs/writing-plugins.md](docs/writing-plugins.md).
 
 | Plugin | What it does | Licence |
 |---|---|---|
-| upscale-anime | Removes noise and enlarges drawings (Real-ESRGAN compact) | BSD-3-Clause |
-| clean-scans | Cleans grain and blur from paper sketches (Real-ESRGAN general) | BSD-3-Clause |
-| clean-scans-gentle | The same, keeping pencil and paper texture (Real-ESRGAN general, wdn) | BSD-3-Clause |
-| upscale-anime-hq | Sharper upscaling for print, slower (Real-ESRGAN anime 6B) | BSD-3-Clause |
+| upscale-anime | Removes noise and enlarges drawings, quick (Real-ESRGAN compact) or in high quality for print (Real-ESRGAN anime 6B) | BSD-3-Clause |
+| clean-scans | Cleans grain and blur from paper sketches, or gently, keeping pencil and paper texture (Real-ESRGAN general and its wdn version) | BSD-3-Clause |
 | flat-colours | Fills each area of your line art with its own color, ready to repaint | CC0-1.0 |
 | remove-background | Cuts out the subject of a drawing or photo and leaves the background clear | Apache-2.0 |
 | remove-background-anime | Cleaner cut-outs of anime characters and drawings, for computers | Apache-2.0 |
@@ -18,6 +16,7 @@ To write one, see [docs/writing-plugins.md](docs/writing-plugins.md).
 | advanced-models | 4 more figures and 21 more hairstyles for the 3D figures | CC-BY-4.0 |
 | brushes-ink | An "Ink" tab: bristle ink, dry sumi, splatter, a soft 6B pencil and stipple | CC0-1.0 |
 | brushes-nature | A "Nature" tab: fur, hair strands, foliage, tall grass, smoke and snow | CC0-1.0 |
+| line-art | Extract line art reads the lines with a drawing model (informative-drawings) | MIT |
 | local-ai-tools | Erases what you select on your device, and redraws it with a ComfyUI you run yourself | MIT |
 
 Each plugin keeps the licence of its own files in its folder.
