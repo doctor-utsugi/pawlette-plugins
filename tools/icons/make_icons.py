@@ -22,6 +22,11 @@ ICONS = {
         <rect x="46" y="46" width="164" height="164" rx="22" {W} opacity=".45" stroke-dasharray="2 30"/>
         <rect x="46" y="130" width="80" height="80" rx="18" fill="#fff"/>
         <path d="M124 132 L196 60 M146 60 H196 V110" {W}/>'''),
+    "line-art": ("#3d4452", "#1f242e", '''
+        <rect x="46" y="38" width="164" height="180" rx="12" fill="#fff"/>
+        <path d="M78 176 C86 120 112 92 140 88 C168 84 182 104 172 128 C160 154 120 150 112 124" fill="none" stroke="#1f242e" stroke-width="11" stroke-linecap="round"/>
+        <path d="M92 196 H164" stroke="#1f242e" stroke-width="8" stroke-linecap="round" opacity=".35"/>
+        <path d="M184 150 l9 22 22 9 -22 9 -9 22 -9 -22 -22 -9 22 -9 z" fill="#ffd96b"/>'''),
     "upscale-anime-hq": ("#7d6bf0", "#5240c4", f'''
         <path d="M52 204 V168 H84 V136 H116 V104 H128" fill="none" stroke="#fff" stroke-width="14" opacity=".55"/>
         <path d="M128 104 C150 70 174 52 206 52" {W}/>
