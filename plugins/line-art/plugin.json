@@ -1,7 +1,7 @@
 {
   "id": "line-art",
   "version": 1,
-  "name": "Line art reader",
+  "name": "Advanced line art extractor",
   "summary": "Extract line art reads the lines with a drawing model: cleaner on pencil, shading and photos",
   "licence": "MIT",
   "icon": "icon.png",

@@ -681,7 +681,7 @@
     {
       "id": "line-art",
       "version": 1,
-      "name": "Line art reader",
+      "name": "Advanced line art extractor",
       "summary": "Extract line art reads the lines with a drawing model: cleaner on pencil, shading and photos",
       "licence": "MIT",
       "engine": "line_art",
@@ -690,8 +690,8 @@
         {
           "name": "plugin.json",
           "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/line-art/plugin.json",
-          "size": 374,
-          "sha256": "62a36745652e851d1e8eaafb5779366ceec28ba4359f07e0f53cb42eda6bfb71"
+          "size": 386,
+          "sha256": "f81157f2edc28756d6559ce697029de3c1cd4898b86f20a2f0be818c84020ff9"
         },
         {
           "name": "model.onnx",
