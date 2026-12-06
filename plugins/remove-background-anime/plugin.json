@@ -6,9 +6,41 @@
   "licence": "Apache-2.0",
   "icon": "icon.png",
   "engine": "matte",
-  "model": {"file": "model.onnx", "tile": 1024, "mean": [0.485, 0.456, 0.406], "std": [1.0, 1.0, 1.0]},
-  "files": ["plugin.json", "model.onnx", "LICENSE", "icon.png"],
+  "how": [
+    "Select the layer with the drawing.",
+    "Choose Plugins › Remove background (HQ). This requires about 2 GB of free memory.",
+    "The cut-out appears on a new layer above your untouched original."
+  ],
+  "model": {
+    "file": "model.onnx",
+    "tile": 1024,
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "files": [
+    "plugin.json",
+    "model.onnx",
+    "LICENSE",
+    "icon.png"
+  ],
   "actions": [
-    {"id": "cut-out", "name": "Remove background (HQ)", "icon": "scissors", "input": "layer", "slots": ["menu", "toolbar"]}
+    {
+      "id": "cut-out",
+      "name": "Remove background (HQ)",
+      "icon": "scissors",
+      "input": "layer",
+      "slots": [
+        "menu",
+        "toolbar"
+      ]
+    }
   ]
 }

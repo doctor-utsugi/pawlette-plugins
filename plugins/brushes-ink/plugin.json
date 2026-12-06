@@ -1,20 +1,24 @@
 {
- "id": "brushes-ink",
- "version": 1,
- "name": "Ink and sketch brushes",
- "summary": "Bristle ink, dry sumi, splatter, a soft 6B pencil and stipple",
- "licence": "CC0-1.0",
- "icon": "icon.png",
- "engine": "brush_pack",
- "files": [
-  "plugin.json",
-  "icon.png",
-  "brushes.json",
-  "bristle.png",
-  "sumi.png",
-  "splatter.png",
-  "graphite.png",
-  "stipple.png"
- ],
- "actions": []
+  "id": "brushes-ink",
+  "version": 1,
+  "name": "Ink and sketch brushes",
+  "summary": "Bristle ink, dry sumi, splatter, a soft 6B pencil and stipple",
+  "licence": "CC0-1.0",
+  "icon": "icon.png",
+  "engine": "brush_pack",
+  "how": [
+    "Open the brush panel.",
+    "Find the new brushes under the Ink tab, and use them like any other brush."
+  ],
+  "files": [
+    "plugin.json",
+    "icon.png",
+    "brushes.json",
+    "bristle.png",
+    "sumi.png",
+    "splatter.png",
+    "graphite.png",
+    "stipple.png"
+  ],
+  "actions": []
 }

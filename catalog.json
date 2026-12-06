@@ -475,12 +475,21 @@
       "licence": "CC0-1.0",
       "engine": "cloud_image",
       "icon": "icon.png",
+      "how": [
+        "Select the layer you want to redraw, or open the page you want coloured.",
+        "Choose Plugins \u203a Improve with AI or Colour with AI, select Gemini or OpenAI, and paste your API key.",
+        "The image goes to that service. Improve creates a new layer above your work, while Colour creates an image you can save."
+      ],
+      "slots": [
+        "menu",
+        "toolbar"
+      ],
       "files": [
         {
           "name": "plugin.json",
           "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/ai-improve/plugin.json",
-          "size": 1237,
-          "sha256": "bf1d60184d82a8f51d75a20b2976718721d89715530255e3195689a9d093491f"
+          "size": 1570,
+          "sha256": "c6053012c6e6074471d7e7ea4c4e64d6e022ba69adace32603aa5b4f1b045903"
         },
         {
           "name": "icon.png",
@@ -498,12 +507,16 @@
       "licence": "CC0-1.0",
       "engine": "brush_pack",
       "icon": "icon.png",
+      "how": [
+        "Open the brush panel.",
+        "Find the new brushes under the Ink tab, and use them like any other brush."
+      ],
       "files": [
         {
           "name": "plugin.json",
           "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/brushes-ink/plugin.json",
-          "size": 385,
-          "sha256": "25ca26fabd5d7bd2e441c0e16bdd5defa067e9f812f8b2243a9f70225d674dd6"
+          "size": 537,
+          "sha256": "e3baceff87c9069b8f37940c5c0054d9441dc8f75979ad0b2c87542f73f9d3f7"
         },
         {
           "name": "icon.png",
@@ -557,12 +570,16 @@
       "licence": "CC0-1.0",
       "engine": "brush_pack",
       "icon": "icon.png",
+      "how": [
+        "Open the brush panel.",
+        "Find the new brushes under the Nature tab, and use them like any other brush."
+      ],
       "files": [
         {
           "name": "plugin.json",
           "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/brushes-nature/plugin.json",
-          "size": 382,
-          "sha256": "af605b41b01261b70fca820235ddbc3ace05d2fea58788272a21ef9bc25175c7"
+          "size": 539,
+          "sha256": "e557d5f8c81b7c3bff67d8bcd909653622734aa2e00537fd7f9e7ce98b5901a2"
         },
         {
           "name": "icon.png",
@@ -622,12 +639,35 @@
       "licence": "BSD-3-Clause",
       "engine": "tiled_image",
       "icon": "icon.png",
+      "how": [
+        "Select the layer containing your scan or photo.",
+        "Choose Plugins \u203a Clean scans and photos. For soft pencil marks and paper texture, use Clean scans, gentle.",
+        "The clean version appears on a new layer above your untouched original. The 2x versions save the whole page as an image twice as wide and high."
+      ],
+      "slots": [
+        "menu",
+        "toolbar"
+      ],
+      "preview": [
+        {
+          "name": "before.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/clean-scans/before.png",
+          "size": 34639,
+          "sha256": "26e2158008da12dbc70fbc0870fa8ae6232f345afb47ce2116f7e1eb77fd8cd5"
+        },
+        {
+          "name": "after.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/clean-scans/after.png",
+          "size": 122429,
+          "sha256": "7e8e9d27d1b9e029281252708c45e507e2f594e08ca1434762b81dba6450a466"
+        }
+      ],
       "files": [
         {
           "name": "plugin.json",
           "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/clean-scans/plugin.json",
-          "size": 1232,
-          "sha256": "adb1dfc4b6024ed04de728c5a796572a8313a26d855285776cbef81a1ed00ea6"
+          "size": 2077,
+          "sha256": "3276ba2694e2f88fa1a87ab0e87169c25b4f49cfa8ed2e485f2d8c3d8f40efaa"
         },
         {
           "name": "model.onnx",
@@ -663,12 +703,35 @@
       "licence": "CC0-1.0",
       "engine": "flats",
       "icon": "icon.png",
+      "how": [
+        "Select the layer with your line art.",
+        "Choose Plugins \u203a Flat colours. If your linework has small gaps, choose Flat colours (lines with gaps).",
+        "The flat colours appear on a new layer beneath your lines. Tap any area with the bucket tool to apply your chosen colour."
+      ],
+      "slots": [
+        "menu",
+        "toolbar"
+      ],
+      "preview": [
+        {
+          "name": "before.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/flat-colours/before.png",
+          "size": 34336,
+          "sha256": "2af369f401790aa16791cc03ebc4fe92a4b50cc494fc8a8f9f8bf16a4d48000e"
+        },
+        {
+          "name": "after.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/flat-colours/after.png",
+          "size": 36197,
+          "sha256": "563715ff5b71f6d189c14b4944bce8f0224271740fec0812cea16bc1244d9e6f"
+        }
+      ],
       "files": [
         {
           "name": "plugin.json",
           "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/flat-colours/plugin.json",
-          "size": 759,
-          "sha256": "1cb8627db3170c7930b53588ca9cd2ba70b7b01b8b5e8c78c2acc9e473548740"
+          "size": 1113,
+          "sha256": "915459b3b52786054b42a0a49943b6d1e434d6608c2d85e6d0d468d5d350c6b1"
         },
         {
           "name": "icon.png",
@@ -686,12 +749,31 @@
       "licence": "MIT",
       "engine": "line_art",
       "icon": "icon.png",
+      "how": [
+        "Select the layer with your sketch or photo.",
+        "Choose Image \u203a Extract line art. The plugin reads the lines in a few seconds.",
+        "Adjust the sliders if needed, then tap Extract. Turn off \"Use the Advanced line art extractor\" to compare the result with the app's own extractor."
+      ],
+      "preview": [
+        {
+          "name": "before.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/line-art/before.png",
+          "size": 209962,
+          "sha256": "9844f4fce83969a68a91e60ccca9ba28556679baba5b60a267af95dcc1f7d3cd"
+        },
+        {
+          "name": "after.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/line-art/after.png",
+          "size": 86332,
+          "sha256": "acb3a2f701ece5a0561f71e736b6116a43af605e40c30355921ac25ff1c81a88"
+        }
+      ],
       "files": [
         {
           "name": "plugin.json",
           "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/line-art/plugin.json",
-          "size": 386,
-          "sha256": "f81157f2edc28756d6559ce697029de3c1cd4898b86f20a2f0be818c84020ff9"
+          "size": 781,
+          "sha256": "e4ec685340775b80cb4ddaf709fef43f92599812d2e4e0c5b0b811f5fdf3a2d1"
         },
         {
           "name": "model.onnx",
@@ -721,12 +803,34 @@
       "licence": "MIT",
       "engine": "local_ai",
       "icon": "icon.png",
+      "how": [
+        "Select the area you want to remove using any selection tool.",
+        "Choose Plugins \u203a Erase selected object. The model fills the space locally using the surrounding image.",
+        "Redraw selection sends the area and your prompt to your own ComfyUI setup."
+      ],
+      "slots": [
+        "menu"
+      ],
+      "preview": [
+        {
+          "name": "before.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/local-ai-tools/before.png",
+          "size": 27800,
+          "sha256": "023c5eb432954ad59626bbdbe2b5f3c3a9db70d3ca3a6cd25ee4957e8906d989"
+        },
+        {
+          "name": "after.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/local-ai-tools/after.png",
+          "size": 30147,
+          "sha256": "f59f9a7ef57f637632af16a260e351e7b6dd3183cca579aaaddf1f71500a5605"
+        }
+      ],
       "files": [
         {
           "name": "plugin.json",
           "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/local-ai-tools/plugin.json",
-          "size": 579,
-          "sha256": "d7648456eb43bc5379b9089f0c0dce705a5a645123be502c3f7602a3013f173c"
+          "size": 1079,
+          "sha256": "135d48479a97012fc378521781cee8ae67d3293644f9fefd0bb2459e08227b7f"
         },
         {
           "name": "icon.png",
@@ -756,12 +860,35 @@
       "licence": "Apache-2.0",
       "engine": "matte",
       "icon": "icon.png",
+      "how": [
+        "Select the layer with your drawing or photo.",
+        "Choose Plugins \u203a Remove background.",
+        "The cut-out appears on a new layer above your untouched original."
+      ],
+      "slots": [
+        "menu",
+        "toolbar"
+      ],
+      "preview": [
+        {
+          "name": "before.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/remove-background/before.png",
+          "size": 31533,
+          "sha256": "6680c222dd70ed54f692503ace14b0fa8870267473f7cbb96bb591f62e34df38"
+        },
+        {
+          "name": "after.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/remove-background/after.png",
+          "size": 16297,
+          "sha256": "0bd354b885cd1a66561063b48898aa3714c77acb6681d7f2a06b042f05bf32a6"
+        }
+      ],
       "files": [
         {
           "name": "plugin.json",
           "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/remove-background/plugin.json",
-          "size": 554,
-          "sha256": "1bea6d970c28f7d89c2881de0da541d0f93295ddb2fd1f3326aacb887aa02ba7"
+          "size": 941,
+          "sha256": "078e3e74231dfbb639a44fa96460212de76b040a223c72cdf36f57fdb097069d"
         },
         {
           "name": "model.onnx",
@@ -791,12 +918,21 @@
       "licence": "Apache-2.0",
       "engine": "matte",
       "icon": "icon.png",
+      "how": [
+        "Select the layer with the drawing.",
+        "Choose Plugins \u203a Remove background (HQ). This requires about 2 GB of free memory.",
+        "The cut-out appears on a new layer above your untouched original."
+      ],
+      "slots": [
+        "menu",
+        "toolbar"
+      ],
       "files": [
         {
           "name": "plugin.json",
           "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/remove-background-anime/plugin.json",
-          "size": 594,
-          "sha256": "fcd5b11c7c7648ff5bc7edef60661a9a8534aa876da711c4f583181b4e224310"
+          "size": 963,
+          "sha256": "0a82399af9094dab4e39a44fe6dab48ae675c583992ca658cfef7db26f554afc"
         },
         {
           "name": "model.onnx",
@@ -826,12 +962,35 @@
       "licence": "BSD-3-Clause",
       "engine": "tiled_image",
       "icon": "icon.png",
+      "how": [
+        "Select the layer with your drawing.",
+        "Choose Plugins \u203a Clean the picture, or choose Clean, high quality for a slower, finer result. The clean copy appears on a new layer above.",
+        "To enlarge your work, choose Upscale 2x to save the whole page as an image twice as wide and high."
+      ],
+      "slots": [
+        "menu",
+        "toolbar"
+      ],
+      "preview": [
+        {
+          "name": "before.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/upscale-anime/before.png",
+          "size": 91895,
+          "sha256": "c36679147b4a61abf4a4f1097630ce81cd662a2ecaa1b8df465090049b31df34"
+        },
+        {
+          "name": "after.png",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/upscale-anime/after.png",
+          "size": 105174,
+          "sha256": "dd9f2b6ae2797e05daa843ae869ef3cb033823bb7fc250cd61fc4474e2e8532f"
+        }
+      ],
       "files": [
         {
           "name": "plugin.json",
           "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/upscale-anime/plugin.json",
-          "size": 1168,
-          "sha256": "48bdaa5242e879cee33a71370e1e3d35d1791393ea5660787030c83fc8666234"
+          "size": 1988,
+          "sha256": "c16d99a84679e17a2ea9b5361eb6a480faa40e2c3402ee52a211fd651fed65d9"
         },
         {
           "name": "model.onnx",

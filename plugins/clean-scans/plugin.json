@@ -6,14 +6,92 @@
   "licence": "BSD-3-Clause",
   "icon": "icon.png",
   "engine": "tiled_image",
-  "model": {"file": "model.onnx", "scale": 4, "tile": 192, "overlap": 8},
-  "files": ["plugin.json", "model.onnx", "model-gentle.onnx", "LICENSE", "icon.png"],
+  "how": [
+    "Select the layer containing your scan or photo.",
+    "Choose Plugins › Clean scans and photos. For soft pencil marks and paper texture, use Clean scans, gentle.",
+    "The clean version appears on a new layer above your untouched original. The 2x versions save the whole page as an image twice as wide and high."
+  ],
+  "preview": [
+    "before.png",
+    "after.png"
+  ],
+  "model": {
+    "file": "model.onnx",
+    "scale": 4,
+    "tile": 192,
+    "overlap": 8
+  },
+  "files": [
+    "plugin.json",
+    "model.onnx",
+    "model-gentle.onnx",
+    "LICENSE",
+    "icon.png"
+  ],
   "actions": [
-    {"id": "clean", "name": "Clean scans and photos", "icon": "sparkles", "input": "layer", "params": {"out_scale": 1}, "slots": ["menu", "toolbar"]},
-    {"id": "upscale", "name": "Clean and upscale 2x", "icon": "scaling", "input": "page", "params": {"out_scale": 2}, "slots": ["menu", "toolbar"]},
-    {"id": "gentle", "name": "Clean scans, gentle", "icon": "sparkles", "input": "layer", "params": {"out_scale": 1}, "slots": ["menu", "toolbar"],
-     "model": {"file": "model-gentle.onnx", "scale": 4, "tile": 192, "overlap": 8}},
-    {"id": "gentle-upscale", "name": "Gentle upscale 2x", "icon": "scaling", "input": "page", "params": {"out_scale": 2}, "slots": ["menu", "toolbar"],
-     "model": {"file": "model-gentle.onnx", "scale": 4, "tile": 192, "overlap": 8}}
+    {
+      "id": "clean",
+      "name": "Clean scans and photos",
+      "icon": "sparkles",
+      "input": "layer",
+      "params": {
+        "out_scale": 1
+      },
+      "slots": [
+        "menu",
+        "toolbar"
+      ]
+    },
+    {
+      "id": "upscale",
+      "name": "Clean and upscale 2x",
+      "icon": "scaling",
+      "input": "page",
+      "params": {
+        "out_scale": 2
+      },
+      "slots": [
+        "menu",
+        "toolbar"
+      ]
+    },
+    {
+      "id": "gentle",
+      "name": "Clean scans, gentle",
+      "icon": "sparkles",
+      "input": "layer",
+      "params": {
+        "out_scale": 1
+      },
+      "slots": [
+        "menu",
+        "toolbar"
+      ],
+      "model": {
+        "file": "model-gentle.onnx",
+        "scale": 4,
+        "tile": 192,
+        "overlap": 8
+      }
+    },
+    {
+      "id": "gentle-upscale",
+      "name": "Gentle upscale 2x",
+      "icon": "scaling",
+      "input": "page",
+      "params": {
+        "out_scale": 2
+      },
+      "slots": [
+        "menu",
+        "toolbar"
+      ],
+      "model": {
+        "file": "model-gentle.onnx",
+        "scale": 4,
+        "tile": 192,
+        "overlap": 8
+      }
+    }
   ]
 }

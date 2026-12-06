@@ -6,6 +6,15 @@
   "licence": "CC0-1.0",
   "icon": "icon.png",
   "engine": "flats",
+  "how": [
+    "Select the layer with your line art.",
+    "Choose Plugins › Flat colours. If your linework has small gaps, choose Flat colours (lines with gaps).",
+    "The flat colours appear on a new layer beneath your lines. Tap any area with the bucket tool to apply your chosen colour."
+  ],
+  "preview": [
+    "before.png",
+    "after.png"
+  ],
   "files": [
     "plugin.json",
     "icon.png"

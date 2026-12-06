@@ -6,6 +6,11 @@
   "licence": "CC0-1.0",
   "icon": "icon.png",
   "engine": "cloud_image",
+  "how": [
+    "Select the layer you want to redraw, or open the page you want coloured.",
+    "Choose Plugins › Improve with AI or Colour with AI, select Gemini or OpenAI, and paste your API key.",
+    "The image goes to that service. Improve creates a new layer above your work, while Colour creates an image you can save."
+  ],
   "providers": {
     "gemini": {
       "model": "gemini-nano-banana-2.1"

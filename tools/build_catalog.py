@@ -28,8 +28,20 @@ def entry(folder, repo):
             url = f"https://raw.githubusercontent.com/{repo}/main/plugins/{manifest['id']}/{name}"
         files.append({"name": name, "url": url, "size": len(data), "sha256": hashlib.sha256(data).hexdigest()})
     keys = ("id", "version", "name", "summary", "licence", "engine")
-    extra = {"icon": manifest["icon"]} if "icon" in manifest else {}
+    extra = {k: manifest[k] for k in ("icon", "how") if k in manifest}
+    slots = sorted({s for a in manifest.get("actions", []) for s in a.get("slots", [])})
+    if slots:
+        extra["slots"] = slots
+    # Shown before installing, so fetched like the icon, but not part of the plugin itself.
+    if "preview" in manifest:
+        extra["preview"] = [small(folder / name, f"https://raw.githubusercontent.com/{repo}/main/plugins/{manifest['id']}/{name}")
+                            for name in manifest["preview"]]
     return {**{k: manifest[k] for k in keys}, **extra, "files": files}
+
+
+def small(path, url):
+    data = path.read_bytes()
+    return {"name": path.name, "url": url, "size": len(data), "sha256": hashlib.sha256(data).hexdigest()}
 
 
 def main():

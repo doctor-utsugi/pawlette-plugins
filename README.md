@@ -20,3 +20,7 @@ To write one, see [docs/writing-plugins.md](docs/writing-plugins.md).
 | local-ai-tools | Erases what you select on your device, and redraws it with a ComfyUI you run yourself | MIT |
 
 Each plugin keeps the licence of its own files in its folder.
+
+The app shows a plugin's `how` steps and its `preview` pictures (`before.png` and `after.png`)
+before it is downloaded. `tools/make_previews.py` makes those pictures from abstract shapes, run
+through each plugin's own model; `tools/build_catalog.py` puts both in the catalog.

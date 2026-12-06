@@ -6,14 +6,92 @@
   "licence": "BSD-3-Clause",
   "icon": "icon.png",
   "engine": "tiled_image",
-  "model": {"file": "model.onnx", "scale": 4, "tile": 192, "overlap": 8},
-  "files": ["plugin.json", "model.onnx", "model-hq.onnx", "LICENSE", "icon.png"],
+  "how": [
+    "Select the layer with your drawing.",
+    "Choose Plugins › Clean the picture, or choose Clean, high quality for a slower, finer result. The clean copy appears on a new layer above.",
+    "To enlarge your work, choose Upscale 2x to save the whole page as an image twice as wide and high."
+  ],
+  "preview": [
+    "before.png",
+    "after.png"
+  ],
+  "model": {
+    "file": "model.onnx",
+    "scale": 4,
+    "tile": 192,
+    "overlap": 8
+  },
+  "files": [
+    "plugin.json",
+    "model.onnx",
+    "model-hq.onnx",
+    "LICENSE",
+    "icon.png"
+  ],
   "actions": [
-    {"id": "clean", "name": "Clean the picture", "icon": "sparkles", "input": "layer", "params": {"out_scale": 1}, "slots": ["menu", "toolbar"]},
-    {"id": "upscale", "name": "Upscale 2x", "icon": "scaling", "input": "page", "params": {"out_scale": 2}, "slots": ["menu", "toolbar"]},
-    {"id": "clean-hq", "name": "Clean, high quality", "icon": "sparkles", "input": "layer", "params": {"out_scale": 1}, "slots": ["menu", "toolbar"],
-     "model": {"file": "model-hq.onnx", "scale": 4, "tile": 128, "overlap": 8}},
-    {"id": "upscale-hq", "name": "Upscale 2x, high quality", "icon": "scaling", "input": "page", "params": {"out_scale": 2}, "slots": ["menu", "toolbar"],
-     "model": {"file": "model-hq.onnx", "scale": 4, "tile": 128, "overlap": 8}}
+    {
+      "id": "clean",
+      "name": "Clean the picture",
+      "icon": "sparkles",
+      "input": "layer",
+      "params": {
+        "out_scale": 1
+      },
+      "slots": [
+        "menu",
+        "toolbar"
+      ]
+    },
+    {
+      "id": "upscale",
+      "name": "Upscale 2x",
+      "icon": "scaling",
+      "input": "page",
+      "params": {
+        "out_scale": 2
+      },
+      "slots": [
+        "menu",
+        "toolbar"
+      ]
+    },
+    {
+      "id": "clean-hq",
+      "name": "Clean, high quality",
+      "icon": "sparkles",
+      "input": "layer",
+      "params": {
+        "out_scale": 1
+      },
+      "slots": [
+        "menu",
+        "toolbar"
+      ],
+      "model": {
+        "file": "model-hq.onnx",
+        "scale": 4,
+        "tile": 128,
+        "overlap": 8
+      }
+    },
+    {
+      "id": "upscale-hq",
+      "name": "Upscale 2x, high quality",
+      "icon": "scaling",
+      "input": "page",
+      "params": {
+        "out_scale": 2
+      },
+      "slots": [
+        "menu",
+        "toolbar"
+      ],
+      "model": {
+        "file": "model-hq.onnx",
+        "scale": 4,
+        "tile": 128,
+        "overlap": 8
+      }
+    }
   ]
 }

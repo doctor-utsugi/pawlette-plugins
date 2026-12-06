@@ -1,15 +1,50 @@
 {
- "id": "local-ai-tools",
- "version": 1,
- "name": "Local AI tools",
- "summary": "Erases what you select, and redraws it with the ComfyUI you run yourself",
- "licence": "MIT",
- "icon": "icon.png",
- "engine": "local_ai",
- "model": {"file": "model.onnx"},
- "files": ["plugin.json", "icon.png", "model.onnx", "LICENSE"],
- "actions": [
-  {"id": "erase", "name": "Erase selected object", "kind": "erase", "input": "selection", "slots": ["menu"]},
-  {"id": "redraw", "name": "Redraw selection", "kind": "redraw", "input": "selection", "slots": ["menu"], "params": {"prompt": ""}}
- ]
+  "id": "local-ai-tools",
+  "version": 1,
+  "name": "Local AI tools",
+  "summary": "Erases what you select, and redraws it with the ComfyUI you run yourself",
+  "licence": "MIT",
+  "icon": "icon.png",
+  "engine": "local_ai",
+  "how": [
+    "Select the area you want to remove using any selection tool.",
+    "Choose Plugins › Erase selected object. The model fills the space locally using the surrounding image.",
+    "Redraw selection sends the area and your prompt to your own ComfyUI setup."
+  ],
+  "preview": [
+    "before.png",
+    "after.png"
+  ],
+  "model": {
+    "file": "model.onnx"
+  },
+  "files": [
+    "plugin.json",
+    "icon.png",
+    "model.onnx",
+    "LICENSE"
+  ],
+  "actions": [
+    {
+      "id": "erase",
+      "name": "Erase selected object",
+      "kind": "erase",
+      "input": "selection",
+      "slots": [
+        "menu"
+      ]
+    },
+    {
+      "id": "redraw",
+      "name": "Redraw selection",
+      "kind": "redraw",
+      "input": "selection",
+      "slots": [
+        "menu"
+      ],
+      "params": {
+        "prompt": ""
+      }
+    }
+  ]
 }

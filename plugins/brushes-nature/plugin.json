@@ -1,21 +1,25 @@
 {
- "id": "brushes-nature",
- "version": 1,
- "name": "Nature brushes",
- "summary": "Fur, hair strands, foliage, tall grass, smoke and snow",
- "licence": "CC0-1.0",
- "icon": "icon.png",
- "engine": "brush_pack",
- "files": [
-  "plugin.json",
-  "icon.png",
-  "brushes.json",
-  "fur.png",
-  "hair.png",
-  "foliage.png",
-  "tall-grass.png",
-  "smoke.png",
-  "snow.png"
- ],
- "actions": []
+  "id": "brushes-nature",
+  "version": 1,
+  "name": "Nature brushes",
+  "summary": "Fur, hair strands, foliage, tall grass, smoke and snow",
+  "licence": "CC0-1.0",
+  "icon": "icon.png",
+  "engine": "brush_pack",
+  "how": [
+    "Open the brush panel.",
+    "Find the new brushes under the Nature tab, and use them like any other brush."
+  ],
+  "files": [
+    "plugin.json",
+    "icon.png",
+    "brushes.json",
+    "fur.png",
+    "hair.png",
+    "foliage.png",
+    "tall-grass.png",
+    "smoke.png",
+    "snow.png"
+  ],
+  "actions": []
 }
