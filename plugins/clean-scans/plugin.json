@@ -1,6 +1,6 @@
 {
   "id": "clean-scans",
-  "version": 2,
+  "version": 3,
   "name": "Clean scans and photos",
   "summary": "For paper sketches: removes grain, blur and JPEG marks, or a gentler clean that keeps pencil and paper texture",
   "licence": "BSD-3-Clause",
@@ -8,7 +8,7 @@
   "engine": "tiled_image",
   "how": [
     "Select the layer containing your scan or photo.",
-    "Choose Plugins › Clean scans and photos. For soft pencil marks and paper texture, use Clean scans, gentle.",
+    "Choose Plugins \u203a Clean scans and photos. For soft pencil marks and paper texture, use Clean scans, gentle.",
     "The clean version appears on a new layer above your untouched original. The 2x versions save the whole page as an image twice as wide and high."
   ],
   "preview": [
@@ -19,14 +19,23 @@
     "file": "model.onnx",
     "scale": 4,
     "tile": 192,
-    "overlap": 8
+    "overlap": 8,
+    "ncnn": {
+      "param": "model.ncnn.param",
+      "bin": "model.ncnn.bin",
+      "tile": 256
+    }
   },
   "files": [
     "plugin.json",
     "model.onnx",
     "model-gentle.onnx",
     "LICENSE",
-    "icon.png"
+    "icon.png",
+    "model.ncnn.param",
+    "model.ncnn.bin",
+    "model-gentle.ncnn.param",
+    "model-gentle.ncnn.bin"
   ],
   "actions": [
     {
@@ -71,7 +80,12 @@
         "file": "model-gentle.onnx",
         "scale": 4,
         "tile": 192,
-        "overlap": 8
+        "overlap": 8,
+        "ncnn": {
+          "param": "model-gentle.ncnn.param",
+          "bin": "model-gentle.ncnn.bin",
+          "tile": 256
+        }
       }
     },
     {
@@ -90,7 +104,12 @@
         "file": "model-gentle.onnx",
         "scale": 4,
         "tile": 192,
-        "overlap": 8
+        "overlap": 8,
+        "ncnn": {
+          "param": "model-gentle.ncnn.param",
+          "bin": "model-gentle.ncnn.bin",
+          "tile": 256
+        }
       }
     }
   ]

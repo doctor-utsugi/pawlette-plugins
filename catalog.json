@@ -633,7 +633,7 @@
     },
     {
       "id": "clean-scans",
-      "version": 2,
+      "version": 3,
       "name": "Clean scans and photos",
       "summary": "For paper sketches: removes grain, blur and JPEG marks, or a gentler clean that keeps pencil and paper texture",
       "licence": "BSD-3-Clause",
@@ -666,18 +666,18 @@
         {
           "name": "plugin.json",
           "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/clean-scans/plugin.json",
-          "size": 2077,
-          "sha256": "3276ba2694e2f88fa1a87ab0e87169c25b4f49cfa8ed2e485f2d8c3d8f40efaa"
+          "size": 2569,
+          "sha256": "1aa843f34a295d67fadd8d64cfeb94947169bc8e4aae47eeeda5f26b24533415"
         },
         {
           "name": "model.onnx",
-          "url": "https://github.com/doctor-utsugi/pawlette-plugins/releases/download/clean-scans-v2/model.onnx",
+          "url": "https://github.com/doctor-utsugi/pawlette-plugins/releases/download/clean-scans-v3/model.onnx",
           "size": 4866363,
           "sha256": "3632a77407ad2c89f4f585ab4672f473185dd903a5a626a26179ce9ed5fb896a"
         },
         {
           "name": "model-gentle.onnx",
-          "url": "https://github.com/doctor-utsugi/pawlette-plugins/releases/download/clean-scans-v2/model-gentle.onnx",
+          "url": "https://github.com/doctor-utsugi/pawlette-plugins/releases/download/clean-scans-v3/model-gentle.onnx",
           "size": 4866363,
           "sha256": "5260a8e70edc0c19d4d8beb860c8252d7eb67864f0b59fad30c22c35a3757663"
         },
@@ -692,6 +692,30 @@
           "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/clean-scans/icon.png",
           "size": 7522,
           "sha256": "f4b3a886d92777dcade5de5dfb81c8e55c3d868d4819dde626272fc7742ac507"
+        },
+        {
+          "name": "model.ncnn.param",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/clean-scans/model.ncnn.param",
+          "size": 6321,
+          "sha256": "a950267ad1e89cb6d5e5e890fe4cf55a5e3526c532a656b9704ce1438455e5fe"
+        },
+        {
+          "name": "model.ncnn.bin",
+          "url": "https://github.com/doctor-utsugi/pawlette-plugins/releases/download/clean-scans-v3/model.ncnn.bin",
+          "size": 2435272,
+          "sha256": "6e92abc6d75cd0e7f7a0a91e7514bc7694f3cbbfe31a5b2a1bbb04b3ee0bdee2"
+        },
+        {
+          "name": "model-gentle.ncnn.param",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/clean-scans/model-gentle.ncnn.param",
+          "size": 6321,
+          "sha256": "a950267ad1e89cb6d5e5e890fe4cf55a5e3526c532a656b9704ce1438455e5fe"
+        },
+        {
+          "name": "model-gentle.ncnn.bin",
+          "url": "https://github.com/doctor-utsugi/pawlette-plugins/releases/download/clean-scans-v3/model-gentle.ncnn.bin",
+          "size": 2435272,
+          "sha256": "6b821e7d26792b07e1861a6c840683e667e9b2ad825016f7d1340c220f2feb57"
         }
       ]
     },
@@ -956,7 +980,7 @@
     },
     {
       "id": "upscale-anime",
-      "version": 2,
+      "version": 3,
       "name": "Upscale and clean",
       "summary": "Removes noise and enlarges drawings, quick or in high quality for print",
       "licence": "BSD-3-Clause",
@@ -989,18 +1013,18 @@
         {
           "name": "plugin.json",
           "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/upscale-anime/plugin.json",
-          "size": 1988,
-          "sha256": "c16d99a84679e17a2ea9b5361eb6a480faa40e2c3402ee52a211fd651fed65d9"
+          "size": 2456,
+          "sha256": "72838c311fe5e8ad36403fbe83ff87bbdbf631d4a02f82b9fdc5a1227449e61e"
         },
         {
           "name": "model.onnx",
-          "url": "https://github.com/doctor-utsugi/pawlette-plugins/releases/download/upscale-anime-v2/model.onnx",
+          "url": "https://github.com/doctor-utsugi/pawlette-plugins/releases/download/upscale-anime-v3/model.onnx",
           "size": 2492843,
           "sha256": "917ef59bd0c3cd1424db8ea315a8b324cc5db94e4b911646d990c560af1b5aec"
         },
         {
           "name": "model-hq.onnx",
-          "url": "https://github.com/doctor-utsugi/pawlette-plugins/releases/download/upscale-anime-v2/model-hq.onnx",
+          "url": "https://github.com/doctor-utsugi/pawlette-plugins/releases/download/upscale-anime-v3/model-hq.onnx",
           "size": 17940193,
           "sha256": "09f33cf7362e16f207fcb6e7da3607f1abd23973d2b44746f8a6aa718f1567e5"
         },
@@ -1015,6 +1039,30 @@
           "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/upscale-anime/icon.png",
           "size": 10618,
           "sha256": "681a08482f59d5ab4166222cb9528ebdc8d130157d68937e9b029d6af5314fee"
+        },
+        {
+          "name": "model.ncnn.param",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/upscale-anime/model.ncnn.param",
+          "size": 3473,
+          "sha256": "75f221da87f3458a658f0d583cfef7e40d328fa85196b1e91cef0d3da0bc38ca"
+        },
+        {
+          "name": "model.ncnn.bin",
+          "url": "https://github.com/doctor-utsugi/pawlette-plugins/releases/download/upscale-anime-v3/model.ncnn.bin",
+          "size": 1247368,
+          "sha256": "3aa6f227bb87747bd3b5387304f0391ed7dbbb35ce9f9efdc15e5bfd14e48643"
+        },
+        {
+          "name": "model-hq.ncnn.param",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/upscale-anime/model-hq.ncnn.param",
+          "size": 26683,
+          "sha256": "06e84e3bfefc233eb64626e537da8ce4f6d650fb1eeaa66e85c9f3f1553658bf"
+        },
+        {
+          "name": "model-hq.ncnn.bin",
+          "url": "https://github.com/doctor-utsugi/pawlette-plugins/releases/download/upscale-anime-v3/model-hq.ncnn.bin",
+          "size": 8943500,
+          "sha256": "8ae291bcc76a4c0ef390e3083320de7f3beb43e82df689f6f2e4caa46e93516c"
         }
       ]
     }
