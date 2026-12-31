@@ -17,7 +17,7 @@ To write one, see [docs/writing-plugins.md](docs/writing-plugins.md).
 | brushes-ink | An "Ink" tab: bristle ink, dry sumi, splatter, a soft 6B pencil and stipple | CC0-1.0 |
 | brushes-nature | A "Nature" tab: fur, hair strands, foliage, tall grass, smoke and snow | CC0-1.0 |
 | line-art | Extract line art reads the lines with a drawing model (informative-drawings) | MIT |
-| local-ai-tools | Erases what you select on your device, and redraws it with a ComfyUI you run yourself | MIT |
+| local-ai-tools | Erases what you select and fills the gap from what surrounds it, on your device | MIT |
 
 Each plugin keeps the licence of its own files in its folder.
 

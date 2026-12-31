@@ -821,16 +821,15 @@
     },
     {
       "id": "local-ai-tools",
-      "version": 1,
+      "version": 2,
       "name": "Local AI tools",
-      "summary": "Erases what you select, and redraws it with the ComfyUI you run yourself",
+      "summary": "Erases what you select and fills the gap from what surrounds it, on your device",
       "licence": "MIT",
       "engine": "local_ai",
       "icon": "icon.png",
       "how": [
         "Select the area you want to remove using any selection tool.",
-        "Choose Plugins \u203a Erase selected object. The model fills the space locally using the surrounding image.",
-        "Redraw selection sends the area and your prompt to your own ComfyUI setup."
+        "Choose Plugins \u203a Erase selected object. The model fills the space locally using the surrounding image."
       ],
       "slots": [
         "menu"
@@ -853,8 +852,8 @@
         {
           "name": "plugin.json",
           "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/local-ai-tools/plugin.json",
-          "size": 1079,
-          "sha256": "135d48479a97012fc378521781cee8ae67d3293644f9fefd0bb2459e08227b7f"
+          "size": 795,
+          "sha256": "28d2118e48d4272b09448abc2b7bd6d2a2db4b7d176b0aa6f8a23225c98617f1"
         },
         {
           "name": "icon.png",
@@ -864,7 +863,7 @@
         },
         {
           "name": "model.onnx",
-          "url": "https://github.com/doctor-utsugi/pawlette-plugins/releases/download/local-ai-tools-v1/model.onnx",
+          "url": "https://github.com/doctor-utsugi/pawlette-plugins/releases/download/local-ai-tools-v2/model.onnx",
           "size": 28042417,
           "sha256": "4e3d0dc436c300558df5b8943590d4af0288ff03e6a633f220c39cc272684b87"
         },

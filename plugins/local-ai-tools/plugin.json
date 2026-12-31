@@ -1,15 +1,14 @@
 {
   "id": "local-ai-tools",
-  "version": 1,
+  "version": 2,
   "name": "Local AI tools",
-  "summary": "Erases what you select, and redraws it with the ComfyUI you run yourself",
+  "summary": "Erases what you select and fills the gap from what surrounds it, on your device",
   "licence": "MIT",
   "icon": "icon.png",
   "engine": "local_ai",
   "how": [
     "Select the area you want to remove using any selection tool.",
-    "Choose Plugins › Erase selected object. The model fills the space locally using the surrounding image.",
-    "Redraw selection sends the area and your prompt to your own ComfyUI setup."
+    "Choose Plugins › Erase selected object. The model fills the space locally using the surrounding image."
   ],
   "preview": [
     "before.png",
@@ -33,18 +32,6 @@
       "slots": [
         "menu"
       ]
-    },
-    {
-      "id": "redraw",
-      "name": "Redraw selection",
-      "kind": "redraw",
-      "input": "selection",
-      "slots": [
-        "menu"
-      ],
-      "params": {
-        "prompt": ""
-      }
     }
   ]
 }
