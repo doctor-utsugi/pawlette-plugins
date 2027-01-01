@@ -469,17 +469,18 @@
     },
     {
       "id": "ai-improve",
-      "version": 1,
+      "version": 2,
       "name": "Improve with AI",
       "summary": "Redraws your picture cleaner using an AI service and account you choose",
       "licence": "CC0-1.0",
-      "engine": "cloud_image",
+      "engine": "script",
       "icon": "icon.png",
       "how": [
-        "Select the layer you want to redraw, or open the page you want coloured.",
-        "Choose Plugins \u203a Improve with AI or Colour with AI, select Gemini or OpenAI, and paste your API key.",
-        "The image goes to that service. Improve creates a new layer above your work, while Colour creates an image you can save."
+        "Press Settings in Plugins \u203a Installed, choose Gemini or OpenAI, and paste your API key.",
+        "Choose Plugins \u203a Improve with AI or Colour with AI, and say whether it works on this layer or on the whole picture.",
+        "The picture goes to that service, which may charge your account. The result comes back on a new layer."
       ],
+      "online": true,
       "slots": [
         "menu",
         "toolbar"
@@ -488,8 +489,14 @@
         {
           "name": "plugin.json",
           "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/ai-improve/plugin.json",
-          "size": 1570,
-          "sha256": "c6053012c6e6074471d7e7ea4c4e64d6e022ba69adace32603aa5b4f1b045903"
+          "size": 1722,
+          "sha256": "74998b4809ce19534d0483458982099ed28df8b0595c71b5621f5c63c924e7d5"
+        },
+        {
+          "name": "ai.gd",
+          "url": "https://raw.githubusercontent.com/doctor-utsugi/pawlette-plugins/main/plugins/ai-improve/ai.gd",
+          "size": 11567,
+          "sha256": "7cc806ca0438f5a331ff981570e36a5a8ee1a490fdf138d337afc087c7ddf26c"
         },
         {
           "name": "icon.png",

@@ -28,7 +28,7 @@ def entry(folder, repo):
             url = f"https://raw.githubusercontent.com/{repo}/main/plugins/{manifest['id']}/{name}"
         files.append({"name": name, "url": url, "size": len(data), "sha256": hashlib.sha256(data).hexdigest()})
     keys = ("id", "version", "name", "summary", "licence", "engine")
-    extra = {k: manifest[k] for k in ("icon", "how") if k in manifest}
+    extra = {k: manifest[k] for k in ("icon", "how", "online") if k in manifest}
     slots = sorted({s for a in manifest.get("actions", []) for s in a.get("slots", [])})
     if slots:
         extra["slots"] = slots

@@ -1,15 +1,18 @@
 {
   "id": "ai-improve",
-  "version": 1,
+  "version": 2,
   "name": "Improve with AI",
   "summary": "Redraws your picture cleaner using an AI service and account you choose",
   "licence": "CC0-1.0",
   "icon": "icon.png",
-  "engine": "cloud_image",
+  "engine": "script",
+  "script": "ai.gd",
+  "online": true,
+  "settings": true,
   "how": [
-    "Select the layer you want to redraw, or open the page you want coloured.",
-    "Choose Plugins › Improve with AI or Colour with AI, select Gemini or OpenAI, and paste your API key.",
-    "The image goes to that service. Improve creates a new layer above your work, while Colour creates an image you can save."
+    "Press Settings in Plugins › Installed, choose Gemini or OpenAI, and paste your API key.",
+    "Choose Plugins › Improve with AI or Colour with AI, and say whether it works on this layer or on the whole picture.",
+    "The picture goes to that service, which may charge your account. The result comes back on a new layer."
   ],
   "providers": {
     "gemini": {
@@ -21,6 +24,7 @@
   },
   "files": [
     "plugin.json",
+    "ai.gd",
     "icon.png"
   ],
   "actions": [
@@ -30,7 +34,8 @@
       "icon": "sparkles",
       "input": "layer",
       "params": {
-        "prompt": "Redraw this picture as a clean, finished illustration. Keep the same subject, pose, composition and style; tidy the lines, even out the colours and add soft, consistent shading. Do not add or remove elements."
+        "prompt": "Redraw this picture as a clean, finished illustration. Keep the same subject, pose, composition and style; tidy the lines, even out the colours and add soft, consistent shading. Do not add or remove elements.",
+        "title": "Improve with AI"
       },
       "slots": [
         "menu",
@@ -43,7 +48,8 @@
       "icon": "paint-bucket",
       "input": "page",
       "params": {
-        "prompt": "Colour this line art. Keep every line exactly where it is; add flat base colours and simple soft shading that suit the subject."
+        "prompt": "Colour this line art. Keep every line exactly where it is; add flat base colours and simple soft shading that suit the subject.",
+        "title": "Colour with AI"
       },
       "slots": [
         "menu",

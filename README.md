@@ -12,7 +12,7 @@ To write one, see [docs/writing-plugins.md](docs/writing-plugins.md).
 | flat-colours | Fills each area of your line art with its own color, ready to repaint | CC0-1.0 |
 | remove-background | Cuts out the subject of a drawing or photo and leaves the background clear | Apache-2.0 |
 | remove-background-anime | Cleaner cut-outs of anime characters and drawings, for computers | Apache-2.0 |
-| ai-improve | Redraws your picture cleaner using an AI service and account you choose | CC0-1.0 |
+| ai-improve | Redraws your picture cleaner using an AI service and account you choose. Brings its own code | CC0-1.0 |
 | advanced-models | 4 more figures and 21 more hairstyles for the 3D figures | CC-BY-4.0 |
 | brushes-ink | An "Ink" tab: bristle ink, dry sumi, splatter, a soft 6B pencil and stipple | CC0-1.0 |
 | brushes-nature | A "Nature" tab: fur, hair strands, foliage, tall grass, smoke and snow | CC0-1.0 |
